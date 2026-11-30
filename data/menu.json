@@ -1,15 +1,10 @@
 {
-  "updated_at": "2026-11-30 09:30:35",
-  "updated_at_display": "2026.11.30 09:30",
+  "updated_at": "2026-11-30 09:40:32",
+  "updated_at_display": "2026.11.30 09:40",
   "date": "2026-11-30",
   "date_display": "11월 30일",
   "weekday": "월",
-  "weather": {
-    "temp": 6.4,
-    "precipitation": 0.0,
-    "condition": "구름 조금",
-    "emoji": "⛅"
-  },
+  "weather": null,
   "office": {
     "address": "서울 금천구 가산디지털2로 30",
     "lat": 37.471364252495015,
@@ -147,19 +142,89 @@
           "lng": 126.88397958
         }
       ],
-      "source": "kakao_posts",
-      "html": "\n                    <img\n                        src=\"https://k.kakaocdn.net/dn/KFvuh/dJMcaiMnJw7/97lDwZtRSsRGfbV2iCdu51/img_xl.jpg\"\n                        class=\"menu-image\"\n                        alt=\"온정찬 오늘의 메뉴\"\n                    >\n                    ",
+      "source": "gemini_ocr",
+      "html": "\n    <div class=\"text-menu\">\n        <div class=\"menu-line cat-main\">🍜 한그릇코너-유부사누끼우동</div>\n<div class=\"menu-line cat-main\">대패삼겹구이&amp;달래부추무침</div>\n<div class=\"menu-line cat-main\">🔥 콘소메한입돈까스*감자튀김</div>\n<div class=\"menu-line cat-soup\">🍜 셀프한강라면</div>\n<div class=\"menu-line cat-soup\">🍲 부대찌개</div>\n<div class=\"menu-line cat-side\">🍳 크래미계란찜</div>\n<div class=\"menu-line cat-side\">🥗 마파소스구운두부</div>\n<div class=\"menu-line cat-side\">양념고추지무침</div>\n<div class=\"menu-line cat-side\">🥗 가든샐러드&amp;두가지드레싱</div>\n<div class=\"menu-line cat-kimchi\">🍲 국내산포기김치</div>\n<div class=\"menu-line cat-kimchi\">무생채</div>\n<div class=\"menu-line cat-drink\">매실차, 옥수수차, 숭늉</div>\n    </div>\n    ",
       "raw_ref": {
         "type": "image",
-        "url": "https://k.kakaocdn.net/dn/KFvuh/dJMcaiMnJw7/97lDwZtRSsRGfbV2iCdu51/img_xl.jpg"
+        "url": "https://k.kakaocdn.net/dn/g1E5k/dJMcagumgav/a1z2tQqF0bfq6NyB5sxkeK/img_xl.jpg"
       },
-      "badges": [],
-      "items": [],
+      "badges": [
+        {
+          "label": "인기",
+          "emoji": "🔥"
+        },
+        {
+          "label": "계란",
+          "emoji": "🍳"
+        },
+        {
+          "label": "면",
+          "emoji": "🍜"
+        },
+        {
+          "label": "국물",
+          "emoji": "🍲"
+        },
+        {
+          "label": "건강식",
+          "emoji": "🥗"
+        }
+      ],
+      "items": [
+        {
+          "name": "한그릇코너-유부사누끼우동",
+          "category": "main"
+        },
+        {
+          "name": "대패삼겹구이&달래부추무침",
+          "category": "main"
+        },
+        {
+          "name": "콘소메한입돈까스*감자튀김",
+          "category": "main"
+        },
+        {
+          "name": "셀프한강라면",
+          "category": "soup"
+        },
+        {
+          "name": "부대찌개",
+          "category": "soup"
+        },
+        {
+          "name": "크래미계란찜",
+          "category": "side"
+        },
+        {
+          "name": "마파소스구운두부",
+          "category": "side"
+        },
+        {
+          "name": "양념고추지무침",
+          "category": "side"
+        },
+        {
+          "name": "가든샐러드&두가지드레싱",
+          "category": "side"
+        },
+        {
+          "name": "국내산포기김치",
+          "category": "kimchi"
+        },
+        {
+          "name": "무생채",
+          "category": "kimchi"
+        },
+        {
+          "name": "매실차, 옥수수차, 숭늉",
+          "category": "drink"
+        }
+      ],
       "price": 7500,
       "source_hash": null,
       "menu_status": "today",
       "menu_date": "2026-11-30",
-      "checked_at": "09:30",
+      "checked_at": "09:40",
       "pipeline_version": 3
     },
     {
