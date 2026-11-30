@@ -1,10 +1,15 @@
 {
-  "updated_at": "2026-11-30 11:10:38",
-  "updated_at_display": "2026.11.30 11:10",
+  "updated_at": "2026-11-30 11:20:30",
+  "updated_at_display": "2026.11.30 11:20",
   "date": "2026-11-30",
   "date_display": "11월 30일",
   "weekday": "월",
-  "weather": null,
+  "weather": {
+    "temp": 10.5,
+    "precipitation": 0.0,
+    "condition": "대체로 맑음",
+    "emoji": "🌤️"
+  },
   "office": {
     "address": "서울 금천구 가산디지털2로 30",
     "lat": 37.471364252495015,
@@ -476,7 +481,7 @@
       "source_hash": null,
       "menu_status": "today",
       "menu_date": "2026-11-30",
-      "checked_at": "11:10",
+      "checked_at": "11:20",
       "pipeline_version": 3
     },
     {
