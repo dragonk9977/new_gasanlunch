@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-02 00:40:34",
-  "updated_at_display": "2026.12.02 00:40",
+  "updated_at": "2026-12-02 09:00:56",
+  "updated_at_display": "2026.12.02 09:00",
   "date": "2026-12-02",
   "date_display": "12월 2일",
   "weekday": "수",
   "weather": {
-    "temp": 0.5,
+    "temp": 2.4,
     "precipitation": 0.0,
-    "condition": "맑음",
-    "emoji": "☀️"
+    "condition": "구름 조금",
+    "emoji": "⛅"
   },
   "office": {
     "address": "서울 금천구 가산디지털2로 30",
@@ -143,19 +143,97 @@
           "lng": 126.88397958
         }
       ],
-      "source": "kakao_posts",
-      "html": "\n                    <img\n                        src=\"https://k.kakaocdn.net/dn/bMzCqf/dJMcaiMqkyp/fFObYVXV2GNECoFGgTbeK1/img_xl.jpg\"\n                        class=\"menu-image\"\n                        alt=\"온정찬 오늘의 메뉴\"\n                    >\n                    ",
+      "source": "gemini_ocr",
+      "html": "\n    <div class=\"text-menu\">\n        <div class=\"menu-line cat-main\">🍜 🍲 버섯칼국수</div>\n<div class=\"menu-line cat-main\">🔥 🥩 김치제육볶음</div>\n<div class=\"menu-line cat-main\">🔥 뿌링클순살치킨</div>\n<div class=\"menu-line cat-main\">🍲 콘치즈푸실리그라탕</div>\n<div class=\"menu-line cat-soup\">🍲 들깨봄동된장국</div>\n<div class=\"menu-line cat-side\">🥗 연두부&amp;양념장</div>\n<div class=\"menu-line cat-side\">치커리무침</div>\n<div class=\"menu-line cat-side\">무생채</div>\n<div class=\"menu-line cat-side\">🥗 가든샐러드&amp;두가지드레싱</div>\n<div class=\"menu-line cat-kimchi\">🍲 국내산포기김치</div>\n<div class=\"menu-line cat-soup\">🍜 셀프한강라면</div>\n<div class=\"menu-line cat-drink\">매실차</div>\n<div class=\"menu-line cat-drink\">옥수수차</div>\n<div class=\"menu-line cat-drink\">숭늉</div>\n    </div>\n    ",
       "raw_ref": {
         "type": "image",
-        "url": "https://k.kakaocdn.net/dn/bMzCqf/dJMcaiMqkyp/fFObYVXV2GNECoFGgTbeK1/img_xl.jpg"
+        "url": "https://k.kakaocdn.net/dn/BWmAr/dJMcaclaFfL/wuy4GQ9VqDyeWOOE3vrS4k/img_xl.jpg"
       },
-      "badges": [],
-      "items": [],
+      "badges": [
+        {
+          "label": "인기",
+          "emoji": "🔥"
+        },
+        {
+          "label": "고기",
+          "emoji": "🥩"
+        },
+        {
+          "label": "면",
+          "emoji": "🍜"
+        },
+        {
+          "label": "국물",
+          "emoji": "🍲"
+        },
+        {
+          "label": "건강식",
+          "emoji": "🥗"
+        }
+      ],
+      "items": [
+        {
+          "name": "버섯칼국수",
+          "category": "main"
+        },
+        {
+          "name": "김치제육볶음",
+          "category": "main"
+        },
+        {
+          "name": "뿌링클순살치킨",
+          "category": "main"
+        },
+        {
+          "name": "콘치즈푸실리그라탕",
+          "category": "main"
+        },
+        {
+          "name": "들깨봄동된장국",
+          "category": "soup"
+        },
+        {
+          "name": "연두부&양념장",
+          "category": "side"
+        },
+        {
+          "name": "치커리무침",
+          "category": "side"
+        },
+        {
+          "name": "무생채",
+          "category": "side"
+        },
+        {
+          "name": "가든샐러드&두가지드레싱",
+          "category": "side"
+        },
+        {
+          "name": "국내산포기김치",
+          "category": "kimchi"
+        },
+        {
+          "name": "셀프한강라면",
+          "category": "soup"
+        },
+        {
+          "name": "매실차",
+          "category": "drink"
+        },
+        {
+          "name": "옥수수차",
+          "category": "drink"
+        },
+        {
+          "name": "숭늉",
+          "category": "drink"
+        }
+      ],
       "price": 7500,
       "source_hash": null,
       "menu_status": "today",
       "menu_date": "2026-12-02",
-      "checked_at": "00:40",
+      "checked_at": "09:00",
       "pipeline_version": 3
     },
     {
@@ -207,19 +285,97 @@
           "lng": 126.8860495
         }
       ],
-      "source": "kakao_profile",
-      "html": "\n                    <img\n                        src=\"https://k.kakaocdn.net/dn/8vt6i/dJMcag14Xmo/nkRfDolZ9bygjHT5qHwbS0/img_xl.jpg\"\n                        class=\"menu-image\"\n                        alt=\"런치투게더 오늘의 메뉴\"\n                    >\n                    ",
+      "source": "gemini_ocr",
+      "html": "\n    <div class=\"text-menu\">\n        <div class=\"menu-line cat-main\">우삼겹대파볶음</div>\n<div class=\"menu-line cat-main\">🔥 양념순살치킨</div>\n<div class=\"menu-line cat-main\">마크니커리</div>\n<div class=\"menu-line cat-soup\">온면</div>\n<div class=\"menu-line cat-side\">세블락소세지볶음</div>\n<div class=\"menu-line cat-side\">명엽채땅콩조림</div>\n<div class=\"menu-line cat-side\">쇠미역&amp;브로콜리초회</div>\n<div class=\"menu-line cat-side\">🥗 그린샐러드 &amp; 드레싱</div>\n<div class=\"menu-line cat-kimchi\">포기김치</div>\n<div class=\"menu-line cat-snack\">🍜 라면땅 or 새우칩</div>\n<div class=\"menu-line cat-snack\">식빵 토스트</div>\n<div class=\"menu-line cat-snack\">요거트&amp;시리얼</div>\n<div class=\"menu-line cat-soup\">🍜 셀프라면</div>\n<div class=\"menu-line cat-drink\">누룽지 숭늉</div>\n<div class=\"menu-line cat-drink\">🍚 잡곡밥 &amp; 백미</div>\n    </div>\n    ",
       "raw_ref": {
         "type": "image",
-        "url": "https://k.kakaocdn.net/dn/8vt6i/dJMcag14Xmo/nkRfDolZ9bygjHT5qHwbS0/img_xl.jpg"
+        "url": "https://k.kakaocdn.net/dn/bdLYo7/dJMcaclaERX/6GaokOHnycbaNxZk9lTyY0/img.png"
       },
-      "badges": [],
-      "items": [],
+      "badges": [
+        {
+          "label": "인기",
+          "emoji": "🔥"
+        },
+        {
+          "label": "면",
+          "emoji": "🍜"
+        },
+        {
+          "label": "밥",
+          "emoji": "🍚"
+        },
+        {
+          "label": "건강식",
+          "emoji": "🥗"
+        }
+      ],
+      "items": [
+        {
+          "name": "우삼겹대파볶음",
+          "category": "main"
+        },
+        {
+          "name": "양념순살치킨",
+          "category": "main"
+        },
+        {
+          "name": "마크니커리",
+          "category": "main"
+        },
+        {
+          "name": "온면",
+          "category": "soup"
+        },
+        {
+          "name": "세블락소세지볶음",
+          "category": "side"
+        },
+        {
+          "name": "명엽채땅콩조림",
+          "category": "side"
+        },
+        {
+          "name": "쇠미역&브로콜리초회",
+          "category": "side"
+        },
+        {
+          "name": "그린샐러드 & 드레싱",
+          "category": "side"
+        },
+        {
+          "name": "포기김치",
+          "category": "kimchi"
+        },
+        {
+          "name": "라면땅 or 새우칩",
+          "category": "snack"
+        },
+        {
+          "name": "식빵 토스트",
+          "category": "snack"
+        },
+        {
+          "name": "요거트&시리얼",
+          "category": "snack"
+        },
+        {
+          "name": "셀프라면",
+          "category": "soup"
+        },
+        {
+          "name": "누룽지 숭늉",
+          "category": "drink"
+        },
+        {
+          "name": "잡곡밥 & 백미",
+          "category": "drink"
+        }
+      ],
       "price": 8000,
       "source_hash": null,
       "menu_status": "today",
       "menu_date": "2026-12-02",
-      "checked_at": "00:40",
+      "checked_at": "09:00",
       "pipeline_version": 3
     },
     {
@@ -344,19 +500,89 @@
           "lng": 126.88241839
         }
       ],
-      "source": "kakao_first",
-      "html": "\n                    <img\n                        src=\"https://k.kakaocdn.net/dn/co76iQ/dJMcaaneczQ/WohryIR5kTN1nRdUfS1tF1/img_xl.jpg\"\n                        class=\"menu-image\"\n                        alt=\"밥심 오늘의 메뉴\"\n                    >\n                    ",
+      "source": "gemini_ocr",
+      "html": "\n    <div class=\"text-menu\">\n        <div class=\"menu-line cat-main\">🥩 지코바닭갈비</div>\n<div class=\"menu-line cat-main\">🍜 짜장면</div>\n<div class=\"menu-line cat-soup\">🍜 🍲 짬뽕국</div>\n<div class=\"menu-line cat-side\">오징어야채초무침</div>\n<div class=\"menu-line cat-side\">참치김치볶음</div>\n<div class=\"menu-line cat-side\">🥗 유채나물무침</div>\n<div class=\"menu-line cat-side\">🥗 야채샐러드 (with 오리엔탈드레싱)</div>\n<div class=\"menu-line cat-kimchi\">알타리김치</div>\n<div class=\"menu-line cat-snack\">찹쌀단팥꽈배기</div>\n<div class=\"menu-line cat-snack\">소떡소떡</div>\n<div class=\"menu-line cat-soup\">🍜 한강라면</div>\n<div class=\"menu-line cat-drink\">누룽지</div>\n<div class=\"menu-line cat-drink\">아이스커피</div>\n    </div>\n    ",
       "raw_ref": {
         "type": "image",
-        "url": "https://k.kakaocdn.net/dn/co76iQ/dJMcaaneczQ/WohryIR5kTN1nRdUfS1tF1/img_xl.jpg"
+        "url": "https://k.kakaocdn.net/dn/bf7z8b/dJMb9928JmM/ZM5w1t4wqY8KNgPuKXNY0K/img_xl.jpg"
       },
-      "badges": [],
-      "items": [],
+      "badges": [
+        {
+          "label": "고기",
+          "emoji": "🥩"
+        },
+        {
+          "label": "면",
+          "emoji": "🍜"
+        },
+        {
+          "label": "국물",
+          "emoji": "🍲"
+        },
+        {
+          "label": "건강식",
+          "emoji": "🥗"
+        }
+      ],
+      "items": [
+        {
+          "name": "지코바닭갈비",
+          "category": "main"
+        },
+        {
+          "name": "짜장면",
+          "category": "main"
+        },
+        {
+          "name": "짬뽕국",
+          "category": "soup"
+        },
+        {
+          "name": "오징어야채초무침",
+          "category": "side"
+        },
+        {
+          "name": "참치김치볶음",
+          "category": "side"
+        },
+        {
+          "name": "유채나물무침",
+          "category": "side"
+        },
+        {
+          "name": "야채샐러드 (with 오리엔탈드레싱)",
+          "category": "side"
+        },
+        {
+          "name": "알타리김치",
+          "category": "kimchi"
+        },
+        {
+          "name": "찹쌀단팥꽈배기",
+          "category": "snack"
+        },
+        {
+          "name": "소떡소떡",
+          "category": "snack"
+        },
+        {
+          "name": "한강라면",
+          "category": "soup"
+        },
+        {
+          "name": "누룽지",
+          "category": "drink"
+        },
+        {
+          "name": "아이스커피",
+          "category": "drink"
+        }
+      ],
       "price": 7500,
       "source_hash": null,
       "menu_status": "today",
       "menu_date": "2026-12-02",
-      "checked_at": "00:40",
+      "checked_at": "09:00",
       "pipeline_version": 3
     }
   ]
