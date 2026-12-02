@@ -1,15 +1,10 @@
 {
-  "updated_at": "2026-12-02 10:40:34",
-  "updated_at_display": "2026.12.02 10:40",
+  "updated_at": "2026-12-02 11:00:49",
+  "updated_at_display": "2026.12.02 11:00",
   "date": "2026-12-02",
   "date_display": "12월 2일",
   "weekday": "수",
-  "weather": {
-    "temp": 6.5,
-    "precipitation": 0.0,
-    "condition": "구름 조금",
-    "emoji": "⛅"
-  },
+  "weather": null,
   "office": {
     "address": "서울 금천구 가산디지털2로 30",
     "lat": 37.471364252495015,
@@ -403,16 +398,81 @@
           "lng": 126.88379085
         }
       ],
-      "source": "none",
-      "html": "\n                    <div class=\"error-menu\">\n                        오늘의 런치타임 메뉴를 찾지 못했습니다.\n                    </div>\n                    ",
-      "raw_ref": null,
-      "badges": [],
-      "items": [],
+      "source": "threads",
+      "html": "\n    <div class=\"text-menu\">\n        <div class=\"menu-line cat-soup\">🥩 🍲 닭곰탕</div>\n<div class=\"menu-line cat-main\">🥩 🌶️ 매운갈비찜</div>\n<div class=\"menu-line cat-main\">모둠튀김</div>\n<div class=\"menu-line cat-side\">🍜 베이컨펜네파스타</div>\n<div class=\"menu-line cat-side\">꿀떡/바람떡</div>\n<div class=\"menu-line cat-side\">건새우쥬키니볶음</div>\n<div class=\"menu-line cat-side\">🥗 가든샐러드</div>\n<div class=\"menu-line cat-kimchi\">포기김치</div>\n<div class=\"menu-line cat-side\">단호박죽</div>\n<div class=\"menu-line cat-soup\">🍜 한강라면/음료</div>\n    </div>\n    ",
+      "raw_ref": {
+        "type": "link",
+        "url": "https://www.threads.net/@lunchtime_ypp"
+      },
+      "badges": [
+        {
+          "label": "고기",
+          "emoji": "🥩"
+        },
+        {
+          "label": "면",
+          "emoji": "🍜"
+        },
+        {
+          "label": "매운맛",
+          "emoji": "🌶️"
+        },
+        {
+          "label": "국물",
+          "emoji": "🍲"
+        },
+        {
+          "label": "건강식",
+          "emoji": "🥗"
+        }
+      ],
+      "items": [
+        {
+          "name": "닭곰탕",
+          "category": "soup"
+        },
+        {
+          "name": "매운갈비찜",
+          "category": "main"
+        },
+        {
+          "name": "모둠튀김",
+          "category": "main"
+        },
+        {
+          "name": "베이컨펜네파스타",
+          "category": "side"
+        },
+        {
+          "name": "꿀떡/바람떡",
+          "category": "side"
+        },
+        {
+          "name": "건새우쥬키니볶음",
+          "category": "side"
+        },
+        {
+          "name": "가든샐러드",
+          "category": "side"
+        },
+        {
+          "name": "포기김치",
+          "category": "kimchi"
+        },
+        {
+          "name": "단호박죽",
+          "category": "side"
+        },
+        {
+          "name": "한강라면/음료",
+          "category": "soup"
+        }
+      ],
       "price": 7500,
       "source_hash": null,
-      "menu_status": "missing",
-      "menu_date": null,
-      "checked_at": null,
+      "menu_status": "today",
+      "menu_date": "2026-12-02",
+      "checked_at": "11:00",
       "pipeline_version": 3
     },
     {
