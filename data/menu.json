@@ -1,15 +1,10 @@
 {
-  "updated_at": "2026-12-03 09:00:52",
-  "updated_at_display": "2026.12.03 09:00",
+  "updated_at": "2026-12-03 09:10:34",
+  "updated_at_display": "2026.12.03 09:10",
   "date": "2026-12-03",
   "date_display": "12월 3일",
   "weekday": "목",
-  "weather": {
-    "temp": 8.0,
-    "precipitation": 0.13,
-    "condition": "이슬비",
-    "emoji": "🌦️"
-  },
+  "weather": null,
   "office": {
     "address": "서울 금천구 가산디지털2로 30",
     "lat": 37.471364252495015,
