@@ -1,10 +1,15 @@
 {
-  "updated_at": "2026-12-03 10:40:35",
-  "updated_at_display": "2026.12.03 10:40",
+  "updated_at": "2026-12-03 11:00:51",
+  "updated_at_display": "2026.12.03 11:00",
   "date": "2026-12-03",
   "date_display": "12월 3일",
   "weekday": "목",
-  "weather": null,
+  "weather": {
+    "temp": 7.1,
+    "precipitation": 0.05,
+    "condition": "이슬비",
+    "emoji": "🌦️"
+  },
   "office": {
     "address": "서울 금천구 가산디지털2로 30",
     "lat": 37.471364252495015,
@@ -410,16 +415,89 @@
           "lng": 126.88379085
         }
       ],
-      "source": "none",
-      "html": "\n                    <div class=\"error-menu\">\n                        오늘의 런치타임 메뉴를 찾지 못했습니다.\n                    </div>\n                    ",
-      "raw_ref": null,
-      "badges": [],
-      "items": [],
+      "source": "threads",
+      "html": "\n    <div class=\"text-menu\">\n        <div class=\"menu-line cat-soup\">🍲 배추우거지된장국</div>\n<div class=\"menu-line cat-main\">🥩 보쌈수육&amp;새우젓</div>\n<div class=\"menu-line cat-main\">🐟 생선까스</div>\n<div class=\"menu-line cat-soup\">🍜 🍲 쟁반막국수</div>\n<div class=\"menu-line cat-side\">무말랭이</div>\n<div class=\"menu-line cat-side\">🥗 시금치나물</div>\n<div class=\"menu-line cat-side\">알배추/상추</div>\n<div class=\"menu-line cat-side\">고추/마늘/쌈장</div>\n<div class=\"menu-line cat-side\">🥗 가든샐러드</div>\n<div class=\"menu-line cat-kimchi\">포기김치</div>\n<div class=\"menu-line cat-side\">누룽지</div>\n<div class=\"menu-line cat-soup\">🍜 한강라면/음료</div>\n    </div>\n    ",
+      "raw_ref": {
+        "type": "link",
+        "url": "https://www.threads.net/@lunchtime_ypp"
+      },
+      "badges": [
+        {
+          "label": "고기",
+          "emoji": "🥩"
+        },
+        {
+          "label": "면",
+          "emoji": "🍜"
+        },
+        {
+          "label": "국물",
+          "emoji": "🍲"
+        },
+        {
+          "label": "생선",
+          "emoji": "🐟"
+        },
+        {
+          "label": "건강식",
+          "emoji": "🥗"
+        }
+      ],
+      "items": [
+        {
+          "name": "배추우거지된장국",
+          "category": "soup"
+        },
+        {
+          "name": "보쌈수육&새우젓",
+          "category": "main"
+        },
+        {
+          "name": "생선까스",
+          "category": "main"
+        },
+        {
+          "name": "쟁반막국수",
+          "category": "soup"
+        },
+        {
+          "name": "무말랭이",
+          "category": "side"
+        },
+        {
+          "name": "시금치나물",
+          "category": "side"
+        },
+        {
+          "name": "알배추/상추",
+          "category": "side"
+        },
+        {
+          "name": "고추/마늘/쌈장",
+          "category": "side"
+        },
+        {
+          "name": "가든샐러드",
+          "category": "side"
+        },
+        {
+          "name": "포기김치",
+          "category": "kimchi"
+        },
+        {
+          "name": "누룽지",
+          "category": "side"
+        },
+        {
+          "name": "한강라면/음료",
+          "category": "soup"
+        }
+      ],
       "price": 7500,
       "source_hash": null,
-      "menu_status": "missing",
-      "menu_date": null,
-      "checked_at": null,
+      "menu_status": "today",
+      "menu_date": "2026-12-03",
+      "checked_at": "11:00",
       "pipeline_version": 3
     },
     {
