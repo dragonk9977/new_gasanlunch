@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-03 11:00:51",
-  "updated_at_display": "2026.12.03 11:00",
+  "updated_at": "2026-12-03 11:10:29",
+  "updated_at_display": "2026.12.03 11:10",
   "date": "2026-12-03",
   "date_display": "12월 3일",
   "weekday": "목",
@@ -497,7 +497,7 @@
       "source_hash": null,
       "menu_status": "today",
       "menu_date": "2026-12-03",
-      "checked_at": "11:00",
+      "checked_at": "11:10",
       "pipeline_version": 3
     },
     {
