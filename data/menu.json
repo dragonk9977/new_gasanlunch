@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-04 09:40:47",
-  "updated_at_display": "2026.12.04 09:40",
+  "updated_at": "2026-12-04 10:01:12",
+  "updated_at_display": "2026.12.04 10:01",
   "date": "2026-12-04",
   "date_display": "12월 4일",
   "weekday": "금",
   "weather": {
-    "temp": 2.3,
+    "temp": 3.9,
     "precipitation": 0.0,
     "condition": "대체로 맑음",
     "emoji": "🌤️"
@@ -155,7 +155,7 @@
       "source_hash": null,
       "menu_status": "today",
       "menu_date": "2026-12-04",
-      "checked_at": "09:40",
+      "checked_at": "10:01",
       "pipeline_version": 3
     },
     {
