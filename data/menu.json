@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04 10:30:41",
-  "updated_at_display": "2026.12.04 10:30",
+  "updated_at": "2026-12-04 10:40:32",
+  "updated_at_display": "2026.12.04 10:40",
   "date": "2026-12-04",
   "date_display": "12월 4일",
   "weekday": "금",
@@ -155,7 +155,7 @@
       "source_hash": null,
       "menu_status": "today",
       "menu_date": "2026-12-04",
-      "checked_at": "10:30",
+      "checked_at": "10:40",
       "pipeline_version": 3
     },
     {
@@ -329,16 +329,81 @@
           "lng": 126.88379085
         }
       ],
-      "source": "none",
-      "html": "\n                    <div class=\"error-menu\">\n                        오늘의 런치타임 메뉴를 찾지 못했습니다.\n                    </div>\n                    ",
-      "raw_ref": null,
-      "badges": [],
-      "items": [],
+      "source": "threads",
+      "html": "\n    <div class=\"text-menu\">\n        <div class=\"menu-line cat-soup\">🍲 미역국</div>\n<div class=\"menu-line cat-main\">🥩 🥗 콩나물불고기</div>\n<div class=\"menu-line cat-main\">🔥 치킨안심텐더&amp;머스타드</div>\n<div class=\"menu-line cat-main\">웨지감자튀김&amp;허니버터시즈닝</div>\n<div class=\"menu-line cat-main\">직화소세지구이</div>\n<div class=\"menu-line cat-kimchi\">🥗 봄동나물겉절이</div>\n<div class=\"menu-line cat-side\">🥗 가든샐러드</div>\n<div class=\"menu-line cat-kimchi\">포기김치</div>\n<div class=\"menu-line cat-side\">누룽지</div>\n<div class=\"menu-line cat-soup\">🍜 한강라면/음료</div>\n    </div>\n    ",
+      "raw_ref": {
+        "type": "link",
+        "url": "https://www.threads.net/@lunchtime_ypp"
+      },
+      "badges": [
+        {
+          "label": "인기",
+          "emoji": "🔥"
+        },
+        {
+          "label": "고기",
+          "emoji": "🥩"
+        },
+        {
+          "label": "면",
+          "emoji": "🍜"
+        },
+        {
+          "label": "국물",
+          "emoji": "🍲"
+        },
+        {
+          "label": "건강식",
+          "emoji": "🥗"
+        }
+      ],
+      "items": [
+        {
+          "name": "미역국",
+          "category": "soup"
+        },
+        {
+          "name": "콩나물불고기",
+          "category": "main"
+        },
+        {
+          "name": "치킨안심텐더&머스타드",
+          "category": "main"
+        },
+        {
+          "name": "웨지감자튀김&허니버터시즈닝",
+          "category": "main"
+        },
+        {
+          "name": "직화소세지구이",
+          "category": "main"
+        },
+        {
+          "name": "봄동나물겉절이",
+          "category": "kimchi"
+        },
+        {
+          "name": "가든샐러드",
+          "category": "side"
+        },
+        {
+          "name": "포기김치",
+          "category": "kimchi"
+        },
+        {
+          "name": "누룽지",
+          "category": "side"
+        },
+        {
+          "name": "한강라면/음료",
+          "category": "soup"
+        }
+      ],
       "price": 7500,
       "source_hash": null,
-      "menu_status": "missing",
-      "menu_date": null,
-      "checked_at": null,
+      "menu_status": "today",
+      "menu_date": "2026-12-04",
+      "checked_at": "10:40",
       "pipeline_version": 3
     },
     {
