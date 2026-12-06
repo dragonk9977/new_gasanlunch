@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-07 00:10:33",
-  "updated_at_display": "2026.12.07 00:10",
+  "updated_at": "2026-12-07 00:20:35",
+  "updated_at_display": "2026.12.07 00:20",
   "date": "2026-12-07",
   "date_display": "12월 7일",
   "weekday": "월",
   "weather": {
     "temp": 9.9,
-    "precipitation": 0.05,
+    "precipitation": 0.08,
     "condition": "이슬비",
     "emoji": "🌦️"
   },
@@ -53,7 +53,7 @@
       "source_hash": "89778af489877b99",
       "menu_status": "today",
       "menu_date": "2026-12-07",
-      "checked_at": "00:10",
+      "checked_at": "00:20",
       "pipeline_version": 3
     },
     {
@@ -97,7 +97,7 @@
       "source_hash": null,
       "menu_status": "today",
       "menu_date": "2026-12-07",
-      "checked_at": "00:10",
+      "checked_at": "00:20",
       "pipeline_version": 3
     },
     {
@@ -161,7 +161,7 @@
       "source_hash": null,
       "menu_status": "today",
       "menu_date": "2026-12-07",
-      "checked_at": "00:10",
+      "checked_at": "00:20",
       "pipeline_version": 3
     },
     {
@@ -298,7 +298,7 @@
       "source_hash": null,
       "menu_status": "today",
       "menu_date": "2026-12-07",
-      "checked_at": "00:10",
+      "checked_at": "00:20",
       "pipeline_version": 3
     }
   ]
