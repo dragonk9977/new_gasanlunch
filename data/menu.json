@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-07 10:10:36",
-  "updated_at_display": "2026.12.07 10:10",
+  "updated_at": "2026-12-07 10:20:38",
+  "updated_at_display": "2026.12.07 10:20",
   "date": "2026-12-07",
   "date_display": "12월 7일",
   "weekday": "월",
   "weather": {
-    "temp": 12.1,
+    "temp": 12.2,
     "precipitation": 0.0,
     "condition": "구름 조금",
     "emoji": "⛅"
@@ -151,19 +151,97 @@
           "lng": 126.88397958
         }
       ],
-      "source": "kakao_posts",
-      "html": "\n                    <img\n                        src=\"https://k.kakaocdn.net/dn/c33m8S/dJMcaieSVDG/KMBlDXLGZlvebQK2pvAwK1/img_xl.jpg\"\n                        class=\"menu-image\"\n                        alt=\"온정찬 오늘의 메뉴\"\n                    >\n                    ",
+      "source": "gemini_ocr",
+      "html": "\n    <div class=\"text-menu\">\n        <div class=\"menu-line cat-main\">🥩 🌶️ 매콤마늘돈목살구이</div>\n<div class=\"menu-line cat-main\">🔥 치킨모짜치즈까스&amp;유자소스</div>\n<div class=\"menu-line cat-main\">캠핑소시지버섯구이</div>\n<div class=\"menu-line cat-soup\">🥩 🍲 🥗 차돌순두부찌개</div>\n<div class=\"menu-line cat-soup\">🍜 🍲 잔치국수&amp;김치고명</div>\n<div class=\"menu-line cat-side\">볼어묵조림</div>\n<div class=\"menu-line cat-side\">양배추찜&amp;들깨쌈장</div>\n<div class=\"menu-line cat-side\">모듬야채무침</div>\n<div class=\"menu-line cat-side\">무생채</div>\n<div class=\"menu-line cat-side\">🥗 가든샐러드&amp;두가지드레싱</div>\n<div class=\"menu-line cat-soup\">🍜 셀프한강라면</div>\n<div class=\"menu-line cat-kimchi\">🍲 국내산포기김치</div>\n<div class=\"menu-line cat-drink\">매실차, 옥수수차, 숭늉</div>\n    </div>\n    ",
       "raw_ref": {
         "type": "image",
-        "url": "https://k.kakaocdn.net/dn/c33m8S/dJMcaieSVDG/KMBlDXLGZlvebQK2pvAwK1/img_xl.jpg"
+        "url": "https://k.kakaocdn.net/dn/cbiOjE/dJMcaguq9YR/Y606W4hiBdWmQIiAwgZpT1/img_xl.jpg"
       },
-      "badges": [],
-      "items": [],
+      "badges": [
+        {
+          "label": "인기",
+          "emoji": "🔥"
+        },
+        {
+          "label": "고기",
+          "emoji": "🥩"
+        },
+        {
+          "label": "면",
+          "emoji": "🍜"
+        },
+        {
+          "label": "매운맛",
+          "emoji": "🌶️"
+        },
+        {
+          "label": "국물",
+          "emoji": "🍲"
+        },
+        {
+          "label": "건강식",
+          "emoji": "🥗"
+        }
+      ],
+      "items": [
+        {
+          "name": "매콤마늘돈목살구이",
+          "category": "main"
+        },
+        {
+          "name": "치킨모짜치즈까스&유자소스",
+          "category": "main"
+        },
+        {
+          "name": "캠핑소시지버섯구이",
+          "category": "main"
+        },
+        {
+          "name": "차돌순두부찌개",
+          "category": "soup"
+        },
+        {
+          "name": "잔치국수&김치고명",
+          "category": "soup"
+        },
+        {
+          "name": "볼어묵조림",
+          "category": "side"
+        },
+        {
+          "name": "양배추찜&들깨쌈장",
+          "category": "side"
+        },
+        {
+          "name": "모듬야채무침",
+          "category": "side"
+        },
+        {
+          "name": "무생채",
+          "category": "side"
+        },
+        {
+          "name": "가든샐러드&두가지드레싱",
+          "category": "side"
+        },
+        {
+          "name": "셀프한강라면",
+          "category": "soup"
+        },
+        {
+          "name": "국내산포기김치",
+          "category": "kimchi"
+        },
+        {
+          "name": "매실차, 옥수수차, 숭늉",
+          "category": "drink"
+        }
+      ],
       "price": 7500,
       "source_hash": null,
       "menu_status": "today",
       "menu_date": "2026-12-07",
-      "checked_at": "10:10",
+      "checked_at": "10:20",
       "pipeline_version": 3
     },
     {
