@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08 10:40:33",
-  "updated_at_display": "2026.12.08 10:40",
+  "updated_at": "2026-12-08 11:00:50",
+  "updated_at_display": "2026.12.08 11:00",
   "date": "2026-12-08",
   "date_display": "12월 8일",
   "weekday": "화",
@@ -419,16 +419,77 @@
           "lng": 126.88379085
         }
       ],
-      "source": "none",
-      "html": "\n                    <div class=\"error-menu\">\n                        오늘의 런치타임 메뉴를 찾지 못했습니다.\n                    </div>\n                    ",
-      "raw_ref": null,
-      "badges": [],
-      "items": [],
+      "source": "threads",
+      "html": "\n    <div class=\"text-menu\">\n        <div class=\"menu-line cat-soup\">🍲 오뎅국</div>\n<div class=\"menu-line cat-main\">🥩 직화불족발</div>\n<div class=\"menu-line cat-main\">해물까스&amp;타르타르</div>\n<div class=\"menu-line cat-side\">핫도그</div>\n<div class=\"menu-line cat-side\">시금치땅콩소스</div>\n<div class=\"menu-line cat-side\">모둠콩조림</div>\n<div class=\"menu-line cat-side\">🥗 가든샐러드</div>\n<div class=\"menu-line cat-kimchi\">포기김치</div>\n<div class=\"menu-line cat-side\">누룽지</div>\n<div class=\"menu-line cat-soup\">🍜 한강라면/음료</div>\n    </div>\n    ",
+      "raw_ref": {
+        "type": "link",
+        "url": "https://www.threads.net/@lunchtime_ypp"
+      },
+      "badges": [
+        {
+          "label": "고기",
+          "emoji": "🥩"
+        },
+        {
+          "label": "면",
+          "emoji": "🍜"
+        },
+        {
+          "label": "국물",
+          "emoji": "🍲"
+        },
+        {
+          "label": "건강식",
+          "emoji": "🥗"
+        }
+      ],
+      "items": [
+        {
+          "name": "오뎅국",
+          "category": "soup"
+        },
+        {
+          "name": "직화불족발",
+          "category": "main"
+        },
+        {
+          "name": "해물까스&타르타르",
+          "category": "main"
+        },
+        {
+          "name": "핫도그",
+          "category": "side"
+        },
+        {
+          "name": "시금치땅콩소스",
+          "category": "side"
+        },
+        {
+          "name": "모둠콩조림",
+          "category": "side"
+        },
+        {
+          "name": "가든샐러드",
+          "category": "side"
+        },
+        {
+          "name": "포기김치",
+          "category": "kimchi"
+        },
+        {
+          "name": "누룽지",
+          "category": "side"
+        },
+        {
+          "name": "한강라면/음료",
+          "category": "soup"
+        }
+      ],
       "price": 7500,
       "source_hash": null,
-      "menu_status": "missing",
-      "menu_date": null,
-      "checked_at": null,
+      "menu_status": "today",
+      "menu_date": "2026-12-08",
+      "checked_at": "11:00",
       "pipeline_version": 3
     },
     {
