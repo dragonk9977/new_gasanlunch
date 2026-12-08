@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-08 10:10:30",
-  "updated_at_display": "2026.12.08 10:10",
+  "updated_at": "2026-12-08 10:20:29",
+  "updated_at_display": "2026.12.08 10:20",
   "date": "2026-12-08",
   "date_display": "12월 8일",
   "weekday": "화",
   "weather": {
     "temp": 7.1,
-    "precipitation": 0.33,
-    "condition": "비",
-    "emoji": "🌧️"
+    "precipitation": 0.13,
+    "condition": "이슬비",
+    "emoji": "🌦️"
   },
   "office": {
     "address": "서울 금천구 가산디지털2로 30",
@@ -143,19 +143,97 @@
           "lng": 126.88397958
         }
       ],
-      "source": "kakao_posts",
-      "html": "\n                    <img\n                        src=\"https://k.kakaocdn.net/dn/MgzGa/dJMcadDkpW6/54YUBWPaF7mGjbUEGYfss0/img_xl.jpg\"\n                        class=\"menu-image\"\n                        alt=\"온정찬 오늘의 메뉴\"\n                    >\n                    ",
+      "source": "gemini_ocr",
+      "html": "\n    <div class=\"text-menu\">\n        <div class=\"menu-line cat-main\">🥩 큐브돈스테이크&amp;바베큐소스</div>\n<div class=\"menu-line cat-soup\">🍲 홍합살미역국</div>\n<div class=\"menu-line cat-soup\">🌶️ 🍲 한그릇코너-얼큰물만두국</div>\n<div class=\"menu-line cat-side\">소떡김말이강정</div>\n<div class=\"menu-line cat-side\">깻잎고기완자&amp;어묵전</div>\n<div class=\"menu-line cat-side\">진미채쫄면무침</div>\n<div class=\"menu-line cat-side\">🥗 콩나물무침</div>\n<div class=\"menu-line cat-side\">🥗 가든샐러드&amp;두가지드레싱</div>\n<div class=\"menu-line cat-kimchi\">🍲 국내산포기김치</div>\n<div class=\"menu-line cat-kimchi\">무생채</div>\n<div class=\"menu-line cat-soup\">🍜 셀프한강라면</div>\n<div class=\"menu-line cat-drink\">매실차</div>\n<div class=\"menu-line cat-drink\">옥수수차</div>\n<div class=\"menu-line cat-drink\">숭늉</div>\n    </div>\n    ",
       "raw_ref": {
         "type": "image",
-        "url": "https://k.kakaocdn.net/dn/MgzGa/dJMcadDkpW6/54YUBWPaF7mGjbUEGYfss0/img_xl.jpg"
+        "url": "https://k.kakaocdn.net/dn/W0BWZ/dJMcaaOE0Jl/M3cXqgykEtwDfUOOdKrC5K/img_xl.jpg"
       },
-      "badges": [],
-      "items": [],
+      "badges": [
+        {
+          "label": "고기",
+          "emoji": "🥩"
+        },
+        {
+          "label": "면",
+          "emoji": "🍜"
+        },
+        {
+          "label": "매운맛",
+          "emoji": "🌶️"
+        },
+        {
+          "label": "국물",
+          "emoji": "🍲"
+        },
+        {
+          "label": "건강식",
+          "emoji": "🥗"
+        }
+      ],
+      "items": [
+        {
+          "name": "큐브돈스테이크&바베큐소스",
+          "category": "main"
+        },
+        {
+          "name": "홍합살미역국",
+          "category": "soup"
+        },
+        {
+          "name": "한그릇코너-얼큰물만두국",
+          "category": "soup"
+        },
+        {
+          "name": "소떡김말이강정",
+          "category": "side"
+        },
+        {
+          "name": "깻잎고기완자&어묵전",
+          "category": "side"
+        },
+        {
+          "name": "진미채쫄면무침",
+          "category": "side"
+        },
+        {
+          "name": "콩나물무침",
+          "category": "side"
+        },
+        {
+          "name": "가든샐러드&두가지드레싱",
+          "category": "side"
+        },
+        {
+          "name": "국내산포기김치",
+          "category": "kimchi"
+        },
+        {
+          "name": "무생채",
+          "category": "kimchi"
+        },
+        {
+          "name": "셀프한강라면",
+          "category": "soup"
+        },
+        {
+          "name": "매실차",
+          "category": "drink"
+        },
+        {
+          "name": "옥수수차",
+          "category": "drink"
+        },
+        {
+          "name": "숭늉",
+          "category": "drink"
+        }
+      ],
       "price": 7500,
       "source_hash": null,
       "menu_status": "today",
       "menu_date": "2026-12-08",
-      "checked_at": "10:10",
+      "checked_at": "10:20",
       "pipeline_version": 3
     },
     {
