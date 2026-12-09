@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-09 10:40:33",
-  "updated_at_display": "2026.12.09 10:40",
+  "updated_at": "2026-12-09 11:00:46",
+  "updated_at_display": "2026.12.09 11:00",
   "date": "2026-12-09",
   "date_display": "12월 9일",
   "weekday": "수",
   "weather": {
-    "temp": 5.2,
+    "temp": 4.9,
     "precipitation": 0.08,
     "condition": "이슬비",
     "emoji": "🌦️"
@@ -383,16 +383,81 @@
           "lng": 126.88379085
         }
       ],
-      "source": "none",
-      "html": "\n                    <div class=\"error-menu\">\n                        오늘의 런치타임 메뉴를 찾지 못했습니다.\n                    </div>\n                    ",
-      "raw_ref": null,
-      "badges": [],
-      "items": [],
+      "source": "threads",
+      "html": "\n    <div class=\"text-menu\">\n        <div class=\"menu-line cat-soup\">🌶️ 🍲 🥗 얼큰순두부찌개</div>\n<div class=\"menu-line cat-main\">🥩 훈제오리야치찜&amp;머스타드</div>\n<div class=\"menu-line cat-side\">데리야끼한입고기완자</div>\n<div class=\"menu-line cat-side\">메추리알장조림</div>\n<div class=\"menu-line cat-side\">물미역초회</div>\n<div class=\"menu-line cat-side\">무쌈</div>\n<div class=\"menu-line cat-side\">🥗 가든샐러드</div>\n<div class=\"menu-line cat-kimchi\">포기김치</div>\n<div class=\"menu-line cat-side\">단호박죽</div>\n<div class=\"menu-line cat-soup\">🍜 한강라면/음료</div>\n    </div>\n    ",
+      "raw_ref": {
+        "type": "link",
+        "url": "https://www.threads.net/@lunchtime_ypp"
+      },
+      "badges": [
+        {
+          "label": "고기",
+          "emoji": "🥩"
+        },
+        {
+          "label": "면",
+          "emoji": "🍜"
+        },
+        {
+          "label": "매운맛",
+          "emoji": "🌶️"
+        },
+        {
+          "label": "국물",
+          "emoji": "🍲"
+        },
+        {
+          "label": "건강식",
+          "emoji": "🥗"
+        }
+      ],
+      "items": [
+        {
+          "name": "얼큰순두부찌개",
+          "category": "soup"
+        },
+        {
+          "name": "훈제오리야치찜&머스타드",
+          "category": "main"
+        },
+        {
+          "name": "데리야끼한입고기완자",
+          "category": "side"
+        },
+        {
+          "name": "메추리알장조림",
+          "category": "side"
+        },
+        {
+          "name": "물미역초회",
+          "category": "side"
+        },
+        {
+          "name": "무쌈",
+          "category": "side"
+        },
+        {
+          "name": "가든샐러드",
+          "category": "side"
+        },
+        {
+          "name": "포기김치",
+          "category": "kimchi"
+        },
+        {
+          "name": "단호박죽",
+          "category": "side"
+        },
+        {
+          "name": "한강라면/음료",
+          "category": "soup"
+        }
+      ],
       "price": 7500,
       "source_hash": null,
-      "menu_status": "missing",
-      "menu_date": null,
-      "checked_at": null,
+      "menu_status": "today",
+      "menu_date": "2026-12-09",
+      "checked_at": "11:00",
       "pipeline_version": 3
     },
     {
