@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-10 11:10:32",
-  "updated_at_display": "2026.12.10 11:10",
+  "updated_at": "2026-12-10 11:20:39",
+  "updated_at_display": "2026.12.10 11:20",
   "date": "2026-12-10",
   "date_display": "12월 10일",
   "weekday": "목",
   "weather": {
-    "temp": 3.4,
-    "precipitation": 0.25,
+    "temp": 3.5,
+    "precipitation": 0.13,
     "condition": "이슬비",
     "emoji": "🌦️"
   },
@@ -171,7 +171,7 @@
       "source_hash": null,
       "menu_status": "today",
       "menu_date": "2026-12-10",
-      "checked_at": "11:10",
+      "checked_at": "11:20",
       "pipeline_version": 3
     },
     {
@@ -417,9 +417,9 @@
       ],
       "price": 7500,
       "source_hash": null,
-      "menu_status": "preserved_from_previous_run",
+      "menu_status": "today",
       "menu_date": "2026-12-10",
-      "checked_at": "11:00",
+      "checked_at": "11:20",
       "pipeline_version": 3
     },
     {
