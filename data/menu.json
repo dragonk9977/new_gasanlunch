@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10 09:00:53",
-  "updated_at_display": "2026.12.10 09:00",
+  "updated_at": "2026-12-10 09:10:35",
+  "updated_at_display": "2026.12.10 09:10",
   "date": "2026-12-10",
   "date_display": "12월 10일",
   "weekday": "목",
@@ -169,9 +169,9 @@
       "items": [],
       "price": 7500,
       "source_hash": null,
-      "menu_status": "preserved_from_previous_run",
+      "menu_status": "today",
       "menu_date": "2026-12-10",
-      "checked_at": "00:40",
+      "checked_at": "09:10",
       "pipeline_version": 3
     },
     {
@@ -223,19 +223,101 @@
           "lng": 126.8860495
         }
       ],
-      "source": "kakao_profile",
-      "html": "\n                    <img\n                        src=\"https://k.kakaocdn.net/dn/xmNhD/dJMcadkkTyR/jwZTTaSd83LgO95WaquzD0/img_xl.jpg\"\n                        class=\"menu-image\"\n                        alt=\"런치투게더 오늘의 메뉴\"\n                    >\n                    ",
+      "source": "gemini_ocr",
+      "html": "\n    <div class=\"text-menu\">\n        <div class=\"menu-line cat-main\">🍚 가리비달래비빔밥</div>\n<div class=\"menu-line cat-main\">🥩 🌶️ 고추장닭갈비</div>\n<div class=\"menu-line cat-main\">새우멘치카츠</div>\n<div class=\"menu-line cat-main\">참치맛살또띠아롤</div>\n<div class=\"menu-line cat-soup\">🥩 🍲 소고기미역국</div>\n<div class=\"menu-line cat-side\">새송이버섯어묵볶음</div>\n<div class=\"menu-line cat-side\">🥗 시금치나물무침</div>\n<div class=\"menu-line cat-side\">🥗 그린샐러드 &amp; 드레싱</div>\n<div class=\"menu-line cat-kimchi\">포기김치</div>\n<div class=\"menu-line cat-snack\">스테비아요구르트</div>\n<div class=\"menu-line cat-snack\">토스트</div>\n<div class=\"menu-line cat-snack\">누룽지승늉</div>\n<div class=\"menu-line cat-snack\">요거트</div>\n<div class=\"menu-line cat-snack\">시리얼</div>\n<div class=\"menu-line cat-drink\">아메리카노</div>\n    </div>\n    ",
       "raw_ref": {
         "type": "image",
-        "url": "https://k.kakaocdn.net/dn/xmNhD/dJMcadkkTyR/jwZTTaSd83LgO95WaquzD0/img_xl.jpg"
+        "url": "https://k.kakaocdn.net/dn/cKtAoe/dJMcacseQdk/t48afoyA3uueNvbj9FcHYk/img.png"
       },
-      "badges": [],
-      "items": [],
+      "badges": [
+        {
+          "label": "고기",
+          "emoji": "🥩"
+        },
+        {
+          "label": "밥",
+          "emoji": "🍚"
+        },
+        {
+          "label": "매운맛",
+          "emoji": "🌶️"
+        },
+        {
+          "label": "국물",
+          "emoji": "🍲"
+        },
+        {
+          "label": "건강식",
+          "emoji": "🥗"
+        }
+      ],
+      "items": [
+        {
+          "name": "가리비달래비빔밥",
+          "category": "main"
+        },
+        {
+          "name": "고추장닭갈비",
+          "category": "main"
+        },
+        {
+          "name": "새우멘치카츠",
+          "category": "main"
+        },
+        {
+          "name": "참치맛살또띠아롤",
+          "category": "main"
+        },
+        {
+          "name": "소고기미역국",
+          "category": "soup"
+        },
+        {
+          "name": "새송이버섯어묵볶음",
+          "category": "side"
+        },
+        {
+          "name": "시금치나물무침",
+          "category": "side"
+        },
+        {
+          "name": "그린샐러드 & 드레싱",
+          "category": "side"
+        },
+        {
+          "name": "포기김치",
+          "category": "kimchi"
+        },
+        {
+          "name": "스테비아요구르트",
+          "category": "snack"
+        },
+        {
+          "name": "토스트",
+          "category": "snack"
+        },
+        {
+          "name": "누룽지승늉",
+          "category": "snack"
+        },
+        {
+          "name": "요거트",
+          "category": "snack"
+        },
+        {
+          "name": "시리얼",
+          "category": "snack"
+        },
+        {
+          "name": "아메리카노",
+          "category": "drink"
+        }
+      ],
       "price": 8000,
       "source_hash": null,
-      "menu_status": "preserved_from_previous_run",
+      "menu_status": "today",
       "menu_date": "2026-12-10",
-      "checked_at": "00:40",
+      "checked_at": "09:10",
       "pipeline_version": 3
     },
     {
@@ -360,19 +442,105 @@
           "lng": 126.88241839
         }
       ],
-      "source": "kakao_first",
-      "html": "\n                    <img\n                        src=\"https://k.kakaocdn.net/dn/cCZufK/dJMb99Wnhlx/kVN8RRMUBzmWUsbKLSKJfk/img_xl.jpg\"\n                        class=\"menu-image\"\n                        alt=\"밥심 오늘의 메뉴\"\n                    >\n                    ",
+      "source": "gemini_ocr",
+      "html": "\n    <div class=\"text-menu\">\n        <div class=\"menu-line cat-main\">🥩 돼지고기사태떡찜</div>\n<div class=\"menu-line cat-main\">🍚 김치볶음밥</div>\n<div class=\"menu-line cat-main\">🍳 계란후라이</div>\n<div class=\"menu-line cat-main\">🐟 자반고등어조림</div>\n<div class=\"menu-line cat-main\">메밀온소바</div>\n<div class=\"menu-line cat-soup\">🍲 북엇국</div>\n<div class=\"menu-line cat-side\">쥐어채볶음</div>\n<div class=\"menu-line cat-side\">🥗 시금치나물</div>\n<div class=\"menu-line cat-side\">🥗 야채샐러드 (with오리엔탈드레싱)</div>\n<div class=\"menu-line cat-kimchi\">깍두기</div>\n<div class=\"menu-line cat-snack\">오리지널핫도그</div>\n<div class=\"menu-line cat-drink\">누룽지</div>\n<div class=\"menu-line cat-drink\">아이스커피</div>\n<div class=\"menu-line cat-soup\">🍜 한강라면</div>\n    </div>\n    ",
       "raw_ref": {
         "type": "image",
-        "url": "https://k.kakaocdn.net/dn/cCZufK/dJMb99Wnhlx/kVN8RRMUBzmWUsbKLSKJfk/img_xl.jpg"
+        "url": "https://k.kakaocdn.net/dn/bDfD3W/dJMcaiZYgJU/46bjFpGMayqhMKKIOKLX8k/img_xl.jpg"
       },
-      "badges": [],
-      "items": [],
+      "badges": [
+        {
+          "label": "고기",
+          "emoji": "🥩"
+        },
+        {
+          "label": "계란",
+          "emoji": "🍳"
+        },
+        {
+          "label": "면",
+          "emoji": "🍜"
+        },
+        {
+          "label": "밥",
+          "emoji": "🍚"
+        },
+        {
+          "label": "국물",
+          "emoji": "🍲"
+        },
+        {
+          "label": "생선",
+          "emoji": "🐟"
+        },
+        {
+          "label": "건강식",
+          "emoji": "🥗"
+        }
+      ],
+      "items": [
+        {
+          "name": "돼지고기사태떡찜",
+          "category": "main"
+        },
+        {
+          "name": "김치볶음밥",
+          "category": "main"
+        },
+        {
+          "name": "계란후라이",
+          "category": "main"
+        },
+        {
+          "name": "자반고등어조림",
+          "category": "main"
+        },
+        {
+          "name": "메밀온소바",
+          "category": "main"
+        },
+        {
+          "name": "북엇국",
+          "category": "soup"
+        },
+        {
+          "name": "쥐어채볶음",
+          "category": "side"
+        },
+        {
+          "name": "시금치나물",
+          "category": "side"
+        },
+        {
+          "name": "야채샐러드 (with오리엔탈드레싱)",
+          "category": "side"
+        },
+        {
+          "name": "깍두기",
+          "category": "kimchi"
+        },
+        {
+          "name": "오리지널핫도그",
+          "category": "snack"
+        },
+        {
+          "name": "누룽지",
+          "category": "drink"
+        },
+        {
+          "name": "아이스커피",
+          "category": "drink"
+        },
+        {
+          "name": "한강라면",
+          "category": "soup"
+        }
+      ],
       "price": 7500,
       "source_hash": null,
-      "menu_status": "preserved_from_previous_run",
+      "menu_status": "today",
       "menu_date": "2026-12-10",
-      "checked_at": "00:40",
+      "checked_at": "09:10",
       "pipeline_version": 3
     }
   ]
