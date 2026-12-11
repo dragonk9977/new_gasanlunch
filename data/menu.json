@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-11 09:40:31",
-  "updated_at_display": "2026.12.11 09:40",
+  "updated_at": "2026-12-11 10:00:47",
+  "updated_at_display": "2026.12.11 10:00",
   "date": "2026-12-11",
   "date_display": "12월 11일",
   "weekday": "금",
   "weather": {
-    "temp": 1.8,
+    "temp": 2.5,
     "precipitation": 0.0,
     "condition": "흐림",
     "emoji": "☁️"
@@ -147,19 +147,85 @@
           "lng": 126.88397958
         }
       ],
-      "source": "kakao_posts",
-      "html": "\n                    <img\n                        src=\"https://k.kakaocdn.net/dn/bE5uLM/dJMcaagOUiz/0ysVZdEk1rOKhJmatDYPA1/img_xl.jpg\"\n                        class=\"menu-image\"\n                        alt=\"온정찬 오늘의 메뉴\"\n                    >\n                    ",
+      "source": "gemini_ocr",
+      "html": "\n    <div class=\"text-menu\">\n        <div class=\"menu-line cat-main\">🍜 🍲 한그릇 과일-어린잎메밀막국수</div>\n<div class=\"menu-line cat-main\">🥩 마늘보쌈</div>\n<div class=\"menu-line cat-soup\">🍜 셀프한강라면</div>\n<div class=\"menu-line cat-soup\">🍲 🥗 두부호박된장찌개</div>\n<div class=\"menu-line cat-side\">모듬튀김강정</div>\n<div class=\"menu-line cat-side\">고기김치전</div>\n<div class=\"menu-line cat-side\">순대찜&amp;소금장</div>\n<div class=\"menu-line cat-side\">상추&amp;알배기*쌈장</div>\n<div class=\"menu-line cat-side\">🥗 가든샐러드&amp;두가지드레싱</div>\n<div class=\"menu-line cat-kimchi\">🍲 국내산포기김치</div>\n<div class=\"menu-line cat-kimchi\">무생채</div>\n<div class=\"menu-line cat-drink\">매실차, 옥수수차, 숭늉</div>\n    </div>\n    ",
       "raw_ref": {
         "type": "image",
-        "url": "https://k.kakaocdn.net/dn/bE5uLM/dJMcaagOUiz/0ysVZdEk1rOKhJmatDYPA1/img_xl.jpg"
+        "url": "https://k.kakaocdn.net/dn/1CBId/dJMcacZWyiR/JvwVKANkHWzqXraMwCB2sk/img_xl.jpg"
       },
-      "badges": [],
-      "items": [],
+      "badges": [
+        {
+          "label": "고기",
+          "emoji": "🥩"
+        },
+        {
+          "label": "면",
+          "emoji": "🍜"
+        },
+        {
+          "label": "국물",
+          "emoji": "🍲"
+        },
+        {
+          "label": "건강식",
+          "emoji": "🥗"
+        }
+      ],
+      "items": [
+        {
+          "name": "한그릇 과일-어린잎메밀막국수",
+          "category": "main"
+        },
+        {
+          "name": "마늘보쌈",
+          "category": "main"
+        },
+        {
+          "name": "셀프한강라면",
+          "category": "soup"
+        },
+        {
+          "name": "두부호박된장찌개",
+          "category": "soup"
+        },
+        {
+          "name": "모듬튀김강정",
+          "category": "side"
+        },
+        {
+          "name": "고기김치전",
+          "category": "side"
+        },
+        {
+          "name": "순대찜&소금장",
+          "category": "side"
+        },
+        {
+          "name": "상추&알배기*쌈장",
+          "category": "side"
+        },
+        {
+          "name": "가든샐러드&두가지드레싱",
+          "category": "side"
+        },
+        {
+          "name": "국내산포기김치",
+          "category": "kimchi"
+        },
+        {
+          "name": "무생채",
+          "category": "kimchi"
+        },
+        {
+          "name": "매실차, 옥수수차, 숭늉",
+          "category": "drink"
+        }
+      ],
       "price": 7500,
       "source_hash": null,
       "menu_status": "today",
       "menu_date": "2026-12-11",
-      "checked_at": "09:40",
+      "checked_at": "10:00",
       "pipeline_version": 3
     },
     {
