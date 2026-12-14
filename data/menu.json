@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-14 00:40:32",
-  "updated_at_display": "2026.12.14 00:40",
+  "updated_at": "2026-12-14 09:00:45",
+  "updated_at_display": "2026.12.14 09:00",
   "date": "2026-12-14",
   "date_display": "12월 14일",
   "weekday": "월",
   "weather": {
-    "temp": 3.0,
-    "precipitation": 0.05,
-    "condition": "이슬비",
-    "emoji": "🌦️"
+    "temp": 4.7,
+    "precipitation": 0.0,
+    "condition": "흐림",
+    "emoji": "☁️"
   },
   "office": {
     "address": "서울 금천구 가산디지털2로 30",
@@ -476,19 +476,77 @@
           "lng": 126.88241839
         }
       ],
-      "source": "kakao_first",
-      "html": "\n                    <img\n                        src=\"https://k.kakaocdn.net/dn/cVbkvl/dJMcah78JSP/T6YwewSVXo7UPxvKhZdPY1/img_xl.jpg\"\n                        class=\"menu-image\"\n                        alt=\"밥심 오늘의 메뉴\"\n                    >\n                    ",
+      "source": "gemini_ocr",
+      "html": "\n    <div class=\"text-menu\">\n        <div class=\"menu-line cat-main\">🥩 보쌈김치찜</div>\n<div class=\"menu-line cat-main\">🍜 🍲 들기름막국수</div>\n<div class=\"menu-line cat-main\">마라샹궈</div>\n<div class=\"menu-line cat-main\">곤약새우강정</div>\n<div class=\"menu-line cat-soup\">🍲 시래기된장국</div>\n<div class=\"menu-line cat-side\">감자고로켓</div>\n<div class=\"menu-line cat-side\">도라지오이무침</div>\n<div class=\"menu-line cat-side\">🥗 야채샐러드(with 딸기드레싱)</div>\n<div class=\"menu-line cat-kimchi\">시금치겉절이</div>\n<div class=\"menu-line cat-kimchi\">깍두기</div>\n    </div>\n    ",
       "raw_ref": {
         "type": "image",
-        "url": "https://k.kakaocdn.net/dn/cVbkvl/dJMcah78JSP/T6YwewSVXo7UPxvKhZdPY1/img_xl.jpg"
+        "url": "https://k.kakaocdn.net/dn/BnPrv/dJMcagnI8of/V8KtodGEv8qcp2pFSMDAg0/img_xl.jpg"
       },
-      "badges": [],
-      "items": [],
+      "badges": [
+        {
+          "label": "고기",
+          "emoji": "🥩"
+        },
+        {
+          "label": "면",
+          "emoji": "🍜"
+        },
+        {
+          "label": "국물",
+          "emoji": "🍲"
+        },
+        {
+          "label": "건강식",
+          "emoji": "🥗"
+        }
+      ],
+      "items": [
+        {
+          "name": "보쌈김치찜",
+          "category": "main"
+        },
+        {
+          "name": "들기름막국수",
+          "category": "main"
+        },
+        {
+          "name": "마라샹궈",
+          "category": "main"
+        },
+        {
+          "name": "곤약새우강정",
+          "category": "main"
+        },
+        {
+          "name": "시래기된장국",
+          "category": "soup"
+        },
+        {
+          "name": "감자고로켓",
+          "category": "side"
+        },
+        {
+          "name": "도라지오이무침",
+          "category": "side"
+        },
+        {
+          "name": "야채샐러드(with 딸기드레싱)",
+          "category": "side"
+        },
+        {
+          "name": "시금치겉절이",
+          "category": "kimchi"
+        },
+        {
+          "name": "깍두기",
+          "category": "kimchi"
+        }
+      ],
       "price": 7500,
       "source_hash": null,
       "menu_status": "today",
       "menu_date": "2026-12-14",
-      "checked_at": "00:40",
+      "checked_at": "09:00",
       "pipeline_version": 3
     }
   ]
