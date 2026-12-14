@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14 11:14:12",
-  "updated_at_display": "2026.12.14 11:14",
+  "updated_at": "2026-12-14 11:19:54",
+  "updated_at_display": "2026.12.14 11:19",
   "date": "2026-12-14",
   "date_display": "12월 14일",
   "weekday": "월",
@@ -388,16 +388,12 @@
         }
       ],
       "source": "threads",
-      "html": "\n    <div class=\"text-menu\">\n        <div class=\"menu-line cat-soup\">🍲 건새우시금치국</div>\n<div class=\"menu-line cat-main\">백립오븐구이</div>\n<div class=\"menu-line cat-side\">유린기</div>\n<div class=\"menu-line cat-side\">바질크림뇨끼</div>\n<div class=\"menu-line cat-side\">🥗 콩나물무침</div>\n<div class=\"menu-line cat-side\">🐟 오징어젓갈무말랭이</div>\n<div class=\"menu-line cat-side\">🥗 가든샐러드</div>\n<div class=\"menu-line cat-kimchi\">포기김치</div>\n<div class=\"menu-line cat-side\">누룽지</div>\n<div class=\"menu-line cat-soup\">🍜 헌강라면/음료</div>\n<div class=\"menu-line cat-side\">🥩 대파닭개장</div>\n<div class=\"menu-line cat-main\">🥩 🍲 맛동산탕수육</div>\n<div class=\"menu-line cat-side\">감자고로케</div>\n<div class=\"menu-line cat-side\">순대볶음</div>\n<div class=\"menu-line cat-side\">방울토마토치커리</div>\n<div class=\"menu-line cat-side\">견과류조림</div>\n<div class=\"menu-line cat-side\">🥗 가든샐러드</div>\n<div class=\"menu-line cat-kimchi\">포기김치</div>\n<div class=\"menu-line cat-side\">누룽지</div>\n<div class=\"menu-line cat-soup\">🍜 한강라면/음료</div>\n    </div>\n    ",
+      "html": "\n    <div class=\"text-menu\">\n        <div class=\"menu-line cat-soup\">🍲 건새우시금치국</div>\n<div class=\"menu-line cat-main\">백립오븐구이</div>\n<div class=\"menu-line cat-side\">유린기</div>\n<div class=\"menu-line cat-side\">바질크림뇨끼</div>\n<div class=\"menu-line cat-side\">🥗 콩나물무침</div>\n<div class=\"menu-line cat-side\">🐟 오징어젓갈무말랭이</div>\n<div class=\"menu-line cat-side\">🥗 가든샐러드</div>\n<div class=\"menu-line cat-kimchi\">포기김치</div>\n<div class=\"menu-line cat-side\">누룽지</div>\n<div class=\"menu-line cat-soup\">🍜 헌강라면/음료</div>\n    </div>\n    ",
       "raw_ref": {
         "type": "link",
         "url": "https://www.threads.net/@lunchtime_ypp"
       },
       "badges": [
-        {
-          "label": "고기",
-          "emoji": "🥩"
-        },
         {
           "label": "면",
           "emoji": "🍜"
@@ -455,53 +451,13 @@
         {
           "name": "헌강라면/음료",
           "category": "soup"
-        },
-        {
-          "name": "대파닭개장",
-          "category": "side"
-        },
-        {
-          "name": "맛동산탕수육",
-          "category": "main"
-        },
-        {
-          "name": "감자고로케",
-          "category": "side"
-        },
-        {
-          "name": "순대볶음",
-          "category": "side"
-        },
-        {
-          "name": "방울토마토치커리",
-          "category": "side"
-        },
-        {
-          "name": "견과류조림",
-          "category": "side"
-        },
-        {
-          "name": "가든샐러드",
-          "category": "side"
-        },
-        {
-          "name": "포기김치",
-          "category": "kimchi"
-        },
-        {
-          "name": "누룽지",
-          "category": "side"
-        },
-        {
-          "name": "한강라면/음료",
-          "category": "soup"
         }
       ],
       "price": 7500,
       "source_hash": null,
       "menu_status": "today",
       "menu_date": "2026-12-14",
-      "checked_at": "11:14",
+      "checked_at": "11:19",
       "pipeline_version": 4
     },
     {
