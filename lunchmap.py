@@ -787,6 +787,10 @@ def get_threads_menu(driver, url):
             ):
                 break
 
+            # 다음 게시물은 작성자 이름(lunchtime_ypp)으로 시작한다 → 오늘 게시물은 여기서 끝
+            if line == "lunchtime_ypp" and filtered_lines:
+                break
+
             if line in ignored:
                 continue
 
