@@ -49,7 +49,7 @@ OPENROUTER_MODEL = "openrouter/free"
 
 # 이 번호를 올리면, 오늘 이미 "성공"으로 저장된 캐시라도 무효화되고 새 코드로 다시 시도한다.
 # (OCR 프롬프트/해상도/필터 로직을 고칠 때마다 하나씩 올려주면 됨)
-EXTRACTION_PIPELINE_VERSION = 3
+EXTRACTION_PIPELINE_VERSION = 4
 
 weekdays = ["월", "화", "수", "목", "금", "토", "일"]
 
@@ -265,7 +265,9 @@ def crop_ojeong_by_weekday(image_path):
             return buf.getvalue()
 
         # OCR용은 화질을 최대한 유지 (작게 줄이면 글자가 뭉개져서 오독이 심해짐)
-        ocr_bytes = to_jpeg_bytes(cropped_img, max_height=1400, quality=95)
+        # 오정은 포스터 상단의 날짜(MON 14 등)를 AI가 직접 읽어 '이번 주 포스터인지' 검증하도록
+        # 잘라낸 열이 아니라 전체 포스터를 보낸다.
+        ocr_bytes = to_jpeg_bytes(img.convert("RGB"), max_height=2200, quality=95)
 
         # 화면 표시(폴백 이미지)용은 가볍게
         display_bytes = to_jpeg_bytes(cropped_img, max_height=420, quality=90)
@@ -871,7 +873,27 @@ def download_image_bytes(url):
     return None, None
 
 
+# AI가 '오늘 날짜가 아닌 이미지'라고 판단한 식당 (오래된 포스터/게시물 감지용)
+stale_image_restaurants = set()
+
+
 def build_image_extraction_prompt(restaurant_name):
+    if restaurant_name == "오정":
+        return (
+            "이 이미지는 한국 식당 '오정'의 주간 점심 메뉴 포스터입니다. "
+            "월~금 5개 열이 있고, 각 열 위쪽에 요일과 날짜(예: MON 14, TUE 15)가 적혀 있습니다. "
+            f"오늘은 {today.year}년 {today_date_str_space} {today_weekday}요일입니다. "
+            f"포스터 열 머리글에 적힌 날짜 중 오늘 날짜({today.day}일)와 같은 열이 있는지 확인하세요. "
+            "월(月) 표기가 보이면 그것도 함께 확인하세요. "
+            "오늘 날짜와 일치하는 열이 없으면(지난주/다음주 포스터) 반드시 is_today를 false로 하고 items는 []로 답하세요. "
+            "일치하는 열이 있으면 is_today를 true로 하고, items에는 그 열의 메뉴만 담으세요. "
+            "각 항목에 category를 main(메인 요리/특선), soup(국/찌개/탕), side(반찬/나물/볶음), "
+            "kimchi(김치/깍두기/장아찌), snack(간식/과자/후식/빵), drink(음료/차/커피/밥) 중 하나로 "
+            "분류해 main→soup→side→kimchi→snack→drink 순으로 정렬하세요. "
+            "'분식데이' 같은 행사 로고나 제목은 메뉴 항목이 아닙니다. "
+            "다른 설명 없이 JSON 객체 하나만 답변하세요. "
+            '형식: {"is_today":true,"items":[{"name":"오징어김치볶음밥","category":"main"}]}.'
+        )
     return (
         f"이 이미지는 한국 '{restaurant_name}' 식당의 점심 메뉴판입니다. "
         f"오늘은 {today.year}년 {today_date_str_space} {today_weekday}요일입니다. "
@@ -912,6 +934,7 @@ def parse_ai_extraction_response(text, restaurant_name, provider_label):
 
     if is_today is False:
         print(f"     → [{restaurant_name}] {provider_label}: 오늘 날짜 메뉴가 아닌 것으로 판단 (오래된 게시물)")
+        stale_image_restaurants.add(restaurant_name)
         return None
 
     menu_items = _normalize_menu_items(items) if isinstance(items, list) else []
@@ -1144,6 +1167,10 @@ def extract_menu_via_ai(image_bytes, mime_type, restaurant_name):
         record_gemini_attempt(restaurant_name, h, bool(items))
         if items:
             return items, "gemini_ocr"
+
+    # 포스터 날짜가 오늘과 다르다고 이미 판정된 이미지는 다른 모델로 재시도해도 의미 없다
+    if restaurant_name in stale_image_restaurants:
+        return None, None
 
     items = extract_menu_via_openrouter(image_bytes, mime_type, restaurant_name)
     if items:
@@ -1531,6 +1558,8 @@ def should_call_gemini(restaurant_name, current_hash):
         and not entry.get("succeeded")
     ):
         print(f"     → [{restaurant_name}] 지난번과 같은 내용, Gemini 재호출 생략")
+        if entry.get("stale"):
+            stale_image_restaurants.add(restaurant_name)
         return False
 
     return True
@@ -1541,6 +1570,7 @@ def record_gemini_attempt(restaurant_name, current_hash, succeeded):
         "date": today.strftime("%Y-%m-%d"),
         "hash": current_hash,
         "succeeded": succeeded,
+        "stale": restaurant_name in stale_image_restaurants,
     }
 
 
@@ -1721,6 +1751,17 @@ try:
                     badges = compute_badges(menu_lines)
                     items_data = menu_lines
                     source = ocr_source
+                elif item["name"] in stale_image_restaurants:
+                    # 포스터 날짜가 오늘과 안 맞음 = 지난주(또는 다음주) 포스터.
+                    # 지난주 메뉴를 보여주지 않고 안내만 한다. 캐시도 안 됨(source가 ocr이 아님).
+                    raw_ref = None
+                    html_content = """
+                    <div class="error-menu">
+                        📭 이번 주 오정 메뉴 포스터가 아직 안 올라왔어요.<br>
+                        (포스터 날짜가 오늘과 달라요)
+                    </div>
+                    """
+                    source = "stale_image"
                 else:
                     html_content = f"""
                     <img
