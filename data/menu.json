@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-14 10:20:30",
-  "updated_at_display": "2026.12.14 10:20",
+  "updated_at": "2026-12-14 10:30:35",
+  "updated_at_display": "2026.12.14 10:30",
   "date": "2026-12-14",
   "date_display": "12월 14일",
   "weekday": "월",
   "weather": {
-    "temp": 5.5,
+    "temp": 5.7,
     "precipitation": 0.0,
-    "condition": "흐림",
-    "emoji": "☁️"
+    "condition": "구름 조금",
+    "emoji": "⛅"
   },
   "office": {
     "address": "서울 금천구 가산디지털2로 30",
