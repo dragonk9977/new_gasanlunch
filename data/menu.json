@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-15 10:40:32",
-  "updated_at_display": "2026.12.15 10:40",
+  "updated_at": "2026-12-15 11:00:42",
+  "updated_at_display": "2026.12.15 11:00",
   "date": "2026-12-15",
   "date_display": "12월 15일",
   "weekday": "화",
   "weather": {
-    "temp": 4.5,
+    "temp": 4.8,
     "precipitation": 0.0,
     "condition": "흐림",
     "emoji": "☁️"
@@ -423,16 +423,81 @@
           "lng": 126.88379085
         }
       ],
-      "source": "none",
-      "html": "\n                    <div class=\"error-menu\">\n                        오늘의 런치타임 메뉴를 찾지 못했습니다.\n                    </div>\n                    ",
-      "raw_ref": null,
-      "badges": [],
-      "items": [],
+      "source": "threads",
+      "html": "\n    <div class=\"text-menu\">\n        <div class=\"menu-line cat-soup\">🍲 된장찌개</div>\n<div class=\"menu-line cat-main\">🥩 직화데리야끼닭다리구이</div>\n<div class=\"menu-line cat-main\">🐟 생선까스&amp;타르타르</div>\n<div class=\"menu-line cat-side\">쫄면</div>\n<div class=\"menu-line cat-side\">어묵볶음</div>\n<div class=\"menu-line cat-side\">건새우무조림</div>\n<div class=\"menu-line cat-side\">🥗 가든샐러드</div>\n<div class=\"menu-line cat-kimchi\">포기김치</div>\n<div class=\"menu-line cat-side\">누룽지</div>\n<div class=\"menu-line cat-soup\">🍜 한강라면/음료</div>\n    </div>\n    ",
+      "raw_ref": {
+        "type": "link",
+        "url": "https://www.threads.net/@lunchtime_ypp"
+      },
+      "badges": [
+        {
+          "label": "고기",
+          "emoji": "🥩"
+        },
+        {
+          "label": "면",
+          "emoji": "🍜"
+        },
+        {
+          "label": "국물",
+          "emoji": "🍲"
+        },
+        {
+          "label": "생선",
+          "emoji": "🐟"
+        },
+        {
+          "label": "건강식",
+          "emoji": "🥗"
+        }
+      ],
+      "items": [
+        {
+          "name": "된장찌개",
+          "category": "soup"
+        },
+        {
+          "name": "직화데리야끼닭다리구이",
+          "category": "main"
+        },
+        {
+          "name": "생선까스&타르타르",
+          "category": "main"
+        },
+        {
+          "name": "쫄면",
+          "category": "side"
+        },
+        {
+          "name": "어묵볶음",
+          "category": "side"
+        },
+        {
+          "name": "건새우무조림",
+          "category": "side"
+        },
+        {
+          "name": "가든샐러드",
+          "category": "side"
+        },
+        {
+          "name": "포기김치",
+          "category": "kimchi"
+        },
+        {
+          "name": "누룽지",
+          "category": "side"
+        },
+        {
+          "name": "한강라면/음료",
+          "category": "soup"
+        }
+      ],
       "price": 7500,
       "source_hash": null,
-      "menu_status": "missing",
-      "menu_date": null,
-      "checked_at": null,
+      "menu_status": "today",
+      "menu_date": "2026-12-15",
+      "checked_at": "11:00",
       "pipeline_version": 4
     },
     {
