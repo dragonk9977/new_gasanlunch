@@ -12,9 +12,9 @@
   },
   "온정찬": {
     "date": "2026-12-15",
-    "hash": "824cb148a9602d1e",
-    "succeeded": false,
-    "stale": true
+    "hash": "1fd111a54e2e199c",
+    "succeeded": true,
+    "stale": false
   },
   "런치투게더": {
     "date": "2026-12-15",

@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15 09:00:49",
-  "updated_at_display": "2026.12.15 09:00",
+  "updated_at": "2026-12-15 09:10:30",
+  "updated_at_display": "2026.12.15 09:10",
   "date": "2026-12-15",
   "date_display": "12월 15일",
   "weekday": "화",
@@ -151,19 +151,85 @@
           "lng": 126.88397958
         }
       ],
-      "source": "kakao_posts",
-      "html": "\n                    <img\n                        src=\"https://k.kakaocdn.net/dn/bgxhkO/dJMcaa17nn8/So9EtoSLy7HBoxGG30sT3K/img_xl.jpg\"\n                        class=\"menu-image\"\n                        alt=\"온정찬 오늘의 메뉴\"\n                    >\n                    ",
+      "source": "gemini_ocr",
+      "html": "\n    <div class=\"text-menu\">\n        <div class=\"menu-line cat-main\">🍜 한그릇코너-누들짜장떡볶이</div>\n<div class=\"menu-line cat-main\">🥩 소불고기샤브야채볶음</div>\n<div class=\"menu-line cat-main\">고기&amp;김치손만두튀김</div>\n<div class=\"menu-line cat-soup\">🍲 🥗 콩나물해장국</div>\n<div class=\"menu-line cat-side\">바삭보리새우봄동전</div>\n<div class=\"menu-line cat-side\">🥩 훈제오리겨자무침</div>\n<div class=\"menu-line cat-side\">락교마늘종지무침</div>\n<div class=\"menu-line cat-side\">무생채</div>\n<div class=\"menu-line cat-side\">🥗 가든샐러드&amp;두가지드레싱</div>\n<div class=\"menu-line cat-kimchi\">🍲 국내산포기김치</div>\n<div class=\"menu-line cat-soup\">🍜 셀프한강라면</div>\n<div class=\"menu-line cat-drink\">매실차, 옥수수차, 숭늉</div>\n    </div>\n    ",
       "raw_ref": {
         "type": "image",
-        "url": "https://k.kakaocdn.net/dn/bgxhkO/dJMcaa17nn8/So9EtoSLy7HBoxGG30sT3K/img_xl.jpg"
+        "url": "https://k.kakaocdn.net/dn/dkxm4y/dJMcafJko6T/kg0N8q4krculOl7mBxnSfk/img_xl.jpg"
       },
-      "badges": [],
-      "items": [],
+      "badges": [
+        {
+          "label": "고기",
+          "emoji": "🥩"
+        },
+        {
+          "label": "면",
+          "emoji": "🍜"
+        },
+        {
+          "label": "국물",
+          "emoji": "🍲"
+        },
+        {
+          "label": "건강식",
+          "emoji": "🥗"
+        }
+      ],
+      "items": [
+        {
+          "name": "한그릇코너-누들짜장떡볶이",
+          "category": "main"
+        },
+        {
+          "name": "소불고기샤브야채볶음",
+          "category": "main"
+        },
+        {
+          "name": "고기&김치손만두튀김",
+          "category": "main"
+        },
+        {
+          "name": "콩나물해장국",
+          "category": "soup"
+        },
+        {
+          "name": "바삭보리새우봄동전",
+          "category": "side"
+        },
+        {
+          "name": "훈제오리겨자무침",
+          "category": "side"
+        },
+        {
+          "name": "락교마늘종지무침",
+          "category": "side"
+        },
+        {
+          "name": "무생채",
+          "category": "side"
+        },
+        {
+          "name": "가든샐러드&두가지드레싱",
+          "category": "side"
+        },
+        {
+          "name": "국내산포기김치",
+          "category": "kimchi"
+        },
+        {
+          "name": "셀프한강라면",
+          "category": "soup"
+        },
+        {
+          "name": "매실차, 옥수수차, 숭늉",
+          "category": "drink"
+        }
+      ],
       "price": 7500,
       "source_hash": null,
       "menu_status": "today",
       "menu_date": "2026-12-15",
-      "checked_at": "09:00",
+      "checked_at": "09:10",
       "pipeline_version": 4
     },
     {
