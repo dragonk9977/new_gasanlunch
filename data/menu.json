@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-15 09:20:29",
-  "updated_at_display": "2026.12.15 09:20",
+  "updated_at": "2026-12-15 09:30:40",
+  "updated_at_display": "2026.12.15 09:30",
   "date": "2026-12-15",
   "date_display": "12월 15일",
   "weekday": "화",
   "weather": {
-    "temp": 3.4,
+    "temp": 3.6,
     "precipitation": 0.0,
     "condition": "구름 조금",
     "emoji": "⛅"
