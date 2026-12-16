@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16 11:00:36",
-  "updated_at_display": "2026.12.16 11:00",
+  "updated_at": "2026-12-16 11:10:28",
+  "updated_at_display": "2026.12.16 11:10",
   "date": "2026-12-16",
   "date_display": "12월 16일",
   "weekday": "수",
@@ -443,16 +443,81 @@
           "lng": 126.88379085
         }
       ],
-      "source": "none",
-      "html": "\n                    <div class=\"error-menu\">\n                        오늘의 런치타임 메뉴를 찾지 못했습니다.\n                    </div>\n                    ",
-      "raw_ref": null,
-      "badges": [],
-      "items": [],
+      "source": "threads",
+      "html": "\n    <div class=\"text-menu\">\n        <div class=\"menu-line cat-kimchi\">🍜 🍲 김치어묵잔치국수</div>\n<div class=\"menu-line cat-main\">🔥 🥩 제육볶음</div>\n<div class=\"menu-line cat-main\">🔥 등심돈가스&amp;경양식소스</div>\n<div class=\"menu-line cat-side\">옛날소세지전</div>\n<div class=\"menu-line cat-side\">봄동무침</div>\n<div class=\"menu-line cat-side\">간장깻잎지</div>\n<div class=\"menu-line cat-side\">🥗 가든샐러드</div>\n<div class=\"menu-line cat-kimchi\">포기김치</div>\n<div class=\"menu-line cat-side\">단호박죽</div>\n<div class=\"menu-line cat-soup\">🍜 음료/한강라면</div>\n    </div>\n    ",
+      "raw_ref": {
+        "type": "link",
+        "url": "https://www.threads.net/@lunchtime_ypp"
+      },
+      "badges": [
+        {
+          "label": "인기",
+          "emoji": "🔥"
+        },
+        {
+          "label": "고기",
+          "emoji": "🥩"
+        },
+        {
+          "label": "면",
+          "emoji": "🍜"
+        },
+        {
+          "label": "국물",
+          "emoji": "🍲"
+        },
+        {
+          "label": "건강식",
+          "emoji": "🥗"
+        }
+      ],
+      "items": [
+        {
+          "name": "김치어묵잔치국수",
+          "category": "kimchi"
+        },
+        {
+          "name": "제육볶음",
+          "category": "main"
+        },
+        {
+          "name": "등심돈가스&경양식소스",
+          "category": "main"
+        },
+        {
+          "name": "옛날소세지전",
+          "category": "side"
+        },
+        {
+          "name": "봄동무침",
+          "category": "side"
+        },
+        {
+          "name": "간장깻잎지",
+          "category": "side"
+        },
+        {
+          "name": "가든샐러드",
+          "category": "side"
+        },
+        {
+          "name": "포기김치",
+          "category": "kimchi"
+        },
+        {
+          "name": "단호박죽",
+          "category": "side"
+        },
+        {
+          "name": "음료/한강라면",
+          "category": "soup"
+        }
+      ],
       "price": 7500,
       "source_hash": null,
-      "menu_status": "missing",
-      "menu_date": null,
-      "checked_at": null,
+      "menu_status": "today",
+      "menu_date": "2026-12-16",
+      "checked_at": "11:10",
       "pipeline_version": 4
     },
     {
