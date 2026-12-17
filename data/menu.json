@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-18 00:10:26",
-  "updated_at_display": "2026.12.18 00:10",
+  "updated_at": "2026-12-18 00:20:25",
+  "updated_at_display": "2026.12.18 00:20",
   "date": "2026-12-18",
   "date_display": "12월 18일",
   "weekday": "금",
   "weather": {
-    "temp": 3.5,
+    "temp": 3.3,
     "precipitation": 0.0,
     "condition": "구름 조금",
     "emoji": "⛅"
@@ -157,7 +157,7 @@
       "items": [],
       "price": 7500,
       "source_hash": null,
-      "menu_status": "today",
+      "menu_status": "preserved_from_previous_run",
       "menu_date": "2026-12-18",
       "checked_at": "00:10",
       "pipeline_version": 4
@@ -221,7 +221,7 @@
       "items": [],
       "price": 8000,
       "source_hash": null,
-      "menu_status": "today",
+      "menu_status": "preserved_from_previous_run",
       "menu_date": "2026-12-18",
       "checked_at": "00:10",
       "pipeline_version": 4
@@ -358,7 +358,7 @@
       "items": [],
       "price": 7500,
       "source_hash": null,
-      "menu_status": "today",
+      "menu_status": "preserved_from_previous_run",
       "menu_date": "2026-12-18",
       "checked_at": "00:10",
       "pipeline_version": 4
