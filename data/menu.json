@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-17 11:10:24",
-  "updated_at_display": "2026.12.17 11:10",
+  "updated_at": "2026-12-17 11:20:24",
+  "updated_at_display": "2026.12.17 11:20",
   "date": "2026-12-17",
   "date_display": "12월 17일",
   "weekday": "목",
   "weather": {
-    "temp": 4.3,
+    "temp": 4.5,
     "precipitation": 0.0,
     "condition": "구름 조금",
     "emoji": "⛅"
@@ -493,7 +493,7 @@
       "source_hash": null,
       "menu_status": "today",
       "menu_date": "2026-12-17",
-      "checked_at": "11:10",
+      "checked_at": "11:20",
       "pipeline_version": 4
     },
     {
