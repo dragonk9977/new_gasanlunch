@@ -5,25 +5,25 @@
     "succeeded": false
   },
   "밥심": {
-    "date": "2026-12-17",
-    "hash": "29e0d35f1b0d1c61",
-    "succeeded": true,
-    "stale": false
+    "date": "2026-12-18",
+    "hash": "322112681898d478",
+    "succeeded": false,
+    "stale": true
   },
   "온정찬": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "hash": "3b9187b608d9f7c9",
-    "succeeded": true,
+    "succeeded": false,
     "stale": false
   },
   "런치투게더": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "hash": "33dd134ccd6668cb",
-    "succeeded": true,
-    "stale": false
+    "succeeded": false,
+    "stale": true
   },
   "오정": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "hash": "75c422337240afcb",
     "succeeded": true,
     "stale": false
