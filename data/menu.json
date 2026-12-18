@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18 10:30:45",
-  "updated_at_display": "2026.12.18 10:30",
+  "updated_at": "2026-12-18 10:40:33",
+  "updated_at_display": "2026.12.18 10:40",
   "date": "2026-12-18",
   "date_display": "12월 18일",
   "weekday": "금",
@@ -157,9 +157,9 @@
       "items": [],
       "price": 7500,
       "source_hash": null,
-      "menu_status": "preserved_from_previous_run",
+      "menu_status": "today",
       "menu_date": "2026-12-18",
-      "checked_at": "10:20",
+      "checked_at": "10:40",
       "pipeline_version": 4
     },
     {
