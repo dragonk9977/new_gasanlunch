@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-18 11:00:38",
-  "updated_at_display": "2026.12.18 11:00",
+  "updated_at": "2026-12-18 11:10:44",
+  "updated_at_display": "2026.12.18 11:10",
   "date": "2026-12-18",
   "date_display": "12월 18일",
   "weekday": "금",
   "weather": {
-    "temp": 0.5,
+    "temp": 0.7,
     "precipitation": 0.0,
     "condition": "대체로 맑음",
     "emoji": "🌤️"
@@ -157,7 +157,7 @@
       "items": [],
       "price": 7500,
       "source_hash": null,
-      "menu_status": "today",
+      "menu_status": "preserved_from_previous_run",
       "menu_date": "2026-12-18",
       "checked_at": "11:00",
       "pipeline_version": 4
@@ -415,7 +415,7 @@
       "source_hash": null,
       "menu_status": "today",
       "menu_date": "2026-12-18",
-      "checked_at": "11:00",
+      "checked_at": "11:10",
       "pipeline_version": 4
     },
     {
