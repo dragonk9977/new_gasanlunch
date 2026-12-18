@@ -6,9 +6,9 @@
   },
   "밥심": {
     "date": "2026-12-18",
-    "hash": "322112681898d478",
-    "succeeded": false,
-    "stale": true
+    "hash": "0e4d8f57973841a8",
+    "succeeded": true,
+    "stale": false
   },
   "온정찬": {
     "date": "2026-12-18",
