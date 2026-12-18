@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-18 09:20:26",
-  "updated_at_display": "2026.12.18 09:20",
+  "updated_at": "2026-12-18 09:30:27",
+  "updated_at_display": "2026.12.18 09:30",
   "date": "2026-12-18",
   "date_display": "12월 18일",
   "weekday": "금",
   "weather": {
-    "temp": -2.0,
+    "temp": -1.6,
     "precipitation": 0.0,
     "condition": "대체로 맑음",
     "emoji": "🌤️"
@@ -159,7 +159,7 @@
       "source_hash": null,
       "menu_status": "today",
       "menu_date": "2026-12-18",
-      "checked_at": "09:20",
+      "checked_at": "09:30",
       "pipeline_version": 4
     },
     {
@@ -212,10 +212,10 @@
         }
       ],
       "source": "kakao_profile",
-      "html": "\n                    <img\n                        src=\"https://k.kakaocdn.net/dn/bgxQNW/dJMcailGrCn/NZCqKtrRb4aXMWDPucwEPK/img.png\"\n                        class=\"menu-image\"\n                        alt=\"런치투게더 오늘의 메뉴\"\n                    >\n                    ",
+      "html": "\n                    <img\n                        src=\"https://k.kakaocdn.net/dn/b4Mior/dJMcaf967BC/wveXwS5bkVZxLzKR6jDXL0/img_xl.jpg\"\n                        class=\"menu-image\"\n                        alt=\"런치투게더 오늘의 메뉴\"\n                    >\n                    ",
       "raw_ref": {
         "type": "image",
-        "url": "https://k.kakaocdn.net/dn/bgxQNW/dJMcailGrCn/NZCqKtrRb4aXMWDPucwEPK/img.png"
+        "url": "https://k.kakaocdn.net/dn/b4Mior/dJMcaf967BC/wveXwS5bkVZxLzKR6jDXL0/img_xl.jpg"
       },
       "badges": [],
       "items": [],
@@ -223,7 +223,7 @@
       "source_hash": null,
       "menu_status": "today",
       "menu_date": "2026-12-18",
-      "checked_at": "09:20",
+      "checked_at": "09:30",
       "pipeline_version": 4
     },
     {
