@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-18 11:40:24",
-  "updated_at_display": "2026.12.18 11:40",
-  "date": "2026-12-18",
-  "date_display": "12월 18일",
-  "weekday": "금",
+  "updated_at": "2026-12-21 00:10:35",
+  "updated_at_display": "2026.12.21 00:10",
+  "date": "2026-12-21",
+  "date_display": "12월 21일",
+  "weekday": "월",
   "weather": {
-    "temp": 0.8,
+    "temp": -6.8,
     "precipitation": 0.0,
-    "condition": "대체로 맑음",
-    "emoji": "🌤️"
+    "condition": "맑음",
+    "emoji": "☀️"
   },
   "office": {
     "address": "서울 금천구 가산디지털2로 30",
@@ -41,81 +41,16 @@
           "lng": 126.88358378
         }
       ],
-      "source": "gemini_ocr",
-      "html": "\n    <div class=\"text-menu\">\n        <div class=\"menu-line cat-main\">🍜 🍲 &lt;뚝배기&gt;부산식우동국밥</div>\n<div class=\"menu-line cat-main\">🥩 떡갈비산적구이/머스타드</div>\n<div class=\"menu-line cat-side\">🥗 온두부/볶음김치</div>\n<div class=\"menu-line cat-side\">푸실리참치마요</div>\n<div class=\"menu-line cat-side\">그래놀라멸치볶음</div>\n<div class=\"menu-line cat-side\">고추양파 된장무침</div>\n<div class=\"menu-line cat-kimchi\">깍두기</div>\n<div class=\"menu-line cat-snack\">🥗 그린샐러드</div>\n<div class=\"menu-line cat-snack\">코코넛젤리요거&amp;시리얼</div>\n<div class=\"menu-line cat-drink\">누룽지</div>\n<div class=\"menu-line cat-drink\">오미자&amp;매실차</div>\n    </div>\n    ",
-      "raw_ref": {
-        "type": "image",
-        "url": "data:image/jpeg;base64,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"
-      },
-      "badges": [
-        {
-          "label": "고기",
-          "emoji": "🥩"
-        },
-        {
-          "label": "면",
-          "emoji": "🍜"
-        },
-        {
-          "label": "국물",
-          "emoji": "🍲"
-        },
-        {
-          "label": "건강식",
-          "emoji": "🥗"
-        }
-      ],
-      "items": [
-        {
-          "name": "<뚝배기>부산식우동국밥",
-          "category": "main"
-        },
-        {
-          "name": "떡갈비산적구이/머스타드",
-          "category": "main"
-        },
-        {
-          "name": "온두부/볶음김치",
-          "category": "side"
-        },
-        {
-          "name": "푸실리참치마요",
-          "category": "side"
-        },
-        {
-          "name": "그래놀라멸치볶음",
-          "category": "side"
-        },
-        {
-          "name": "고추양파 된장무침",
-          "category": "side"
-        },
-        {
-          "name": "깍두기",
-          "category": "kimchi"
-        },
-        {
-          "name": "그린샐러드",
-          "category": "snack"
-        },
-        {
-          "name": "코코넛젤리요거&시리얼",
-          "category": "snack"
-        },
-        {
-          "name": "누룽지",
-          "category": "drink"
-        },
-        {
-          "name": "오미자&매실차",
-          "category": "drink"
-        }
-      ],
+      "source": "stale_image",
+      "html": "\n                    <div class=\"error-menu\">\n                        📭 이번 주 오정 메뉴 포스터가 아직 안 올라왔어요.<br>\n                        (포스터 날짜가 오늘과 달라요)\n                    </div>\n                    ",
+      "raw_ref": null,
+      "badges": [],
+      "items": [],
       "price": 7500,
       "source_hash": "24d4b7cc6931845a",
       "menu_status": "today",
-      "menu_date": "2026-12-18",
-      "checked_at": "00:00",
+      "menu_date": "2026-12-21",
+      "checked_at": "00:10",
       "pipeline_version": 4
     },
     {
@@ -158,8 +93,8 @@
       "price": 7500,
       "source_hash": null,
       "menu_status": "today",
-      "menu_date": "2026-12-18",
-      "checked_at": "11:40",
+      "menu_date": "2026-12-21",
+      "checked_at": "00:10",
       "pipeline_version": 4
     },
     {
@@ -211,105 +146,19 @@
           "lng": 126.8860495
         }
       ],
-      "source": "gemini_ocr",
-      "html": "\n    <div class=\"text-menu\">\n        <div class=\"menu-line cat-main\">참치마요밥</div>\n<div class=\"menu-line cat-main\">🥩 돼지불백</div>\n<div class=\"menu-line cat-main\">🔥 치킨까스</div>\n<div class=\"menu-line cat-main\">토마토미트스파게티</div>\n<div class=\"menu-line cat-soup\">🍜 🍲 해물짬뽕탕</div>\n<div class=\"menu-line cat-side\">🌶️ 볼어묵고추장조림</div>\n<div class=\"menu-line cat-side\">🥗 열무두부무침</div>\n<div class=\"menu-line cat-side\">🥗 멕시칸과일샐러드</div>\n<div class=\"menu-line cat-kimchi\">포기김치</div>\n<div class=\"menu-line cat-kimchi\">조미김</div>\n<div class=\"menu-line cat-snack\">식빵 토스트</div>\n<div class=\"menu-line cat-snack\">요거트&amp;시리얼</div>\n<div class=\"menu-line cat-snack\">🍜 라면땅 or 새우칩</div>\n<div class=\"menu-line cat-drink\">누룽지 숭늉</div>\n<div class=\"menu-line cat-soup\">🍜 셀프라면</div>\n    </div>\n    ",
+      "source": "kakao_profile",
+      "html": "\n                    <img\n                        src=\"https://k.kakaocdn.net/dn/bR3R7x/dJMcafiaOPX/6kYmsia98qO6thM8rKklzK/img_xl.jpg\"\n                        class=\"menu-image\"\n                        alt=\"런치투게더 오늘의 메뉴\"\n                    >\n                    ",
       "raw_ref": {
         "type": "image",
-        "url": "https://k.kakaocdn.net/dn/dCtajA/dJMcafQaRXP/M848L2R6YEQsUVVy4Gz6zK/img.png"
+        "url": "https://k.kakaocdn.net/dn/bR3R7x/dJMcafiaOPX/6kYmsia98qO6thM8rKklzK/img_xl.jpg"
       },
-      "badges": [
-        {
-          "label": "인기",
-          "emoji": "🔥"
-        },
-        {
-          "label": "고기",
-          "emoji": "🥩"
-        },
-        {
-          "label": "면",
-          "emoji": "🍜"
-        },
-        {
-          "label": "매운맛",
-          "emoji": "🌶️"
-        },
-        {
-          "label": "국물",
-          "emoji": "🍲"
-        },
-        {
-          "label": "건강식",
-          "emoji": "🥗"
-        }
-      ],
-      "items": [
-        {
-          "name": "참치마요밥",
-          "category": "main"
-        },
-        {
-          "name": "돼지불백",
-          "category": "main"
-        },
-        {
-          "name": "치킨까스",
-          "category": "main"
-        },
-        {
-          "name": "토마토미트스파게티",
-          "category": "main"
-        },
-        {
-          "name": "해물짬뽕탕",
-          "category": "soup"
-        },
-        {
-          "name": "볼어묵고추장조림",
-          "category": "side"
-        },
-        {
-          "name": "열무두부무침",
-          "category": "side"
-        },
-        {
-          "name": "멕시칸과일샐러드",
-          "category": "side"
-        },
-        {
-          "name": "포기김치",
-          "category": "kimchi"
-        },
-        {
-          "name": "조미김",
-          "category": "kimchi"
-        },
-        {
-          "name": "식빵 토스트",
-          "category": "snack"
-        },
-        {
-          "name": "요거트&시리얼",
-          "category": "snack"
-        },
-        {
-          "name": "라면땅 or 새우칩",
-          "category": "snack"
-        },
-        {
-          "name": "누룽지 숭늉",
-          "category": "drink"
-        },
-        {
-          "name": "셀프라면",
-          "category": "soup"
-        }
-      ],
+      "badges": [],
+      "items": [],
       "price": 8000,
       "source_hash": null,
       "menu_status": "today",
-      "menu_date": "2026-12-18",
-      "checked_at": "09:40",
+      "menu_date": "2026-12-21",
+      "checked_at": "00:10",
       "pipeline_version": 4
     },
     {
@@ -337,85 +186,16 @@
           "lng": 126.88379085
         }
       ],
-      "source": "threads",
-      "html": "\n    <div class=\"text-menu\">\n        <div class=\"menu-line cat-soup\">🍲 미역국</div>\n<div class=\"menu-line cat-main\">🥩 오삼불고기</div>\n<div class=\"menu-line cat-main\">🥩 함박스테이크</div>\n<div class=\"menu-line cat-main\">모둠튀김</div>\n<div class=\"menu-line cat-side\">🥗 멕시칸샐러드</div>\n<div class=\"menu-line cat-side\">버터롤</div>\n<div class=\"menu-line cat-side\">얼갈이된장무침</div>\n<div class=\"menu-line cat-side\">🥗 시금치나물</div>\n<div class=\"menu-line cat-side\">🥗 가든샐러드</div>\n<div class=\"menu-line cat-kimchi\">포기김치</div>\n<div class=\"menu-line cat-side\">누룽지</div>\n<div class=\"menu-line cat-soup\">🍜 한강라면/음료</div>\n    </div>\n    ",
-      "raw_ref": {
-        "type": "link",
-        "url": "https://www.threads.net/@lunchtime_ypp"
-      },
-      "badges": [
-        {
-          "label": "고기",
-          "emoji": "🥩"
-        },
-        {
-          "label": "면",
-          "emoji": "🍜"
-        },
-        {
-          "label": "국물",
-          "emoji": "🍲"
-        },
-        {
-          "label": "건강식",
-          "emoji": "🥗"
-        }
-      ],
-      "items": [
-        {
-          "name": "미역국",
-          "category": "soup"
-        },
-        {
-          "name": "오삼불고기",
-          "category": "main"
-        },
-        {
-          "name": "함박스테이크",
-          "category": "main"
-        },
-        {
-          "name": "모둠튀김",
-          "category": "main"
-        },
-        {
-          "name": "멕시칸샐러드",
-          "category": "side"
-        },
-        {
-          "name": "버터롤",
-          "category": "side"
-        },
-        {
-          "name": "얼갈이된장무침",
-          "category": "side"
-        },
-        {
-          "name": "시금치나물",
-          "category": "side"
-        },
-        {
-          "name": "가든샐러드",
-          "category": "side"
-        },
-        {
-          "name": "포기김치",
-          "category": "kimchi"
-        },
-        {
-          "name": "누룽지",
-          "category": "side"
-        },
-        {
-          "name": "한강라면/음료",
-          "category": "soup"
-        }
-      ],
+      "source": "none",
+      "html": "\n                    <div class=\"error-menu\">\n                        오늘의 런치타임 메뉴를 찾지 못했습니다.\n                    </div>\n                    ",
+      "raw_ref": null,
+      "badges": [],
+      "items": [],
       "price": 7500,
       "source_hash": null,
-      "menu_status": "today",
-      "menu_date": "2026-12-18",
-      "checked_at": "11:40",
+      "menu_status": "missing",
+      "menu_date": null,
+      "checked_at": null,
       "pipeline_version": 4
     },
     {
@@ -503,89 +283,19 @@
           "lng": 126.88241839
         }
       ],
-      "source": "gemini_ocr",
-      "html": "\n    <div class=\"text-menu\">\n        <div class=\"menu-line cat-main\">🥩 소고기안심찹스테이크</div>\n<div class=\"menu-line cat-main\">🍜 포장마차우동</div>\n<div class=\"menu-line cat-main\">왕새우튀김</div>\n<div class=\"menu-line cat-soup\">🍲 🥗 호박두부새우젓국</div>\n<div class=\"menu-line cat-side\">참치김치볶음</div>\n<div class=\"menu-line cat-side\">멸치마늘쫑볶음</div>\n<div class=\"menu-line cat-side\">🥗 숙주나물</div>\n<div class=\"menu-line cat-side\">아삭이양파무침</div>\n<div class=\"menu-line cat-side\">🥗 야채샐러드(with 키위드레싱)</div>\n<div class=\"menu-line cat-kimchi\">알타리김치</div>\n<div class=\"menu-line cat-snack\">누룽지</div>\n<div class=\"menu-line cat-drink\">아이스커피</div>\n<div class=\"menu-line cat-soup\">🍜 한강라면</div>\n    </div>\n    ",
+      "source": "kakao_first",
+      "html": "\n                    <img\n                        src=\"https://k.kakaocdn.net/dn/c6k7cK/dJMcaaOL5vm/c7CDA2ynUvY70MDUP2tfQK/img_xl.jpg\"\n                        class=\"menu-image\"\n                        alt=\"밥심 오늘의 메뉴\"\n                    >\n                    ",
       "raw_ref": {
         "type": "image",
-        "url": "https://k.kakaocdn.net/dn/g4BTJ/dJMcajyclQg/1wqHANmEYAEVfXfHsaPkvK/img_xl.jpg"
+        "url": "https://k.kakaocdn.net/dn/c6k7cK/dJMcaaOL5vm/c7CDA2ynUvY70MDUP2tfQK/img_xl.jpg"
       },
-      "badges": [
-        {
-          "label": "고기",
-          "emoji": "🥩"
-        },
-        {
-          "label": "면",
-          "emoji": "🍜"
-        },
-        {
-          "label": "국물",
-          "emoji": "🍲"
-        },
-        {
-          "label": "건강식",
-          "emoji": "🥗"
-        }
-      ],
-      "items": [
-        {
-          "name": "소고기안심찹스테이크",
-          "category": "main"
-        },
-        {
-          "name": "포장마차우동",
-          "category": "main"
-        },
-        {
-          "name": "왕새우튀김",
-          "category": "main"
-        },
-        {
-          "name": "호박두부새우젓국",
-          "category": "soup"
-        },
-        {
-          "name": "참치김치볶음",
-          "category": "side"
-        },
-        {
-          "name": "멸치마늘쫑볶음",
-          "category": "side"
-        },
-        {
-          "name": "숙주나물",
-          "category": "side"
-        },
-        {
-          "name": "아삭이양파무침",
-          "category": "side"
-        },
-        {
-          "name": "야채샐러드(with 키위드레싱)",
-          "category": "side"
-        },
-        {
-          "name": "알타리김치",
-          "category": "kimchi"
-        },
-        {
-          "name": "누룽지",
-          "category": "snack"
-        },
-        {
-          "name": "아이스커피",
-          "category": "drink"
-        },
-        {
-          "name": "한강라면",
-          "category": "soup"
-        }
-      ],
+      "badges": [],
+      "items": [],
       "price": 7500,
       "source_hash": null,
       "menu_status": "today",
-      "menu_date": "2026-12-18",
-      "checked_at": "09:00",
+      "menu_date": "2026-12-21",
+      "checked_at": "00:10",
       "pipeline_version": 4
     }
   ]
