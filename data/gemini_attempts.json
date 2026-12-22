@@ -15,5 +15,17 @@
     "hash": "789db2c2ca384d35",
     "succeeded": true,
     "stale": false
+  },
+  "온정찬": {
+    "date": "2026-12-22",
+    "hash": "843f4c33c7f55979",
+    "succeeded": true,
+    "stale": false
+  },
+  "런치투게더": {
+    "date": "2026-12-22",
+    "hash": "92540003c35abd27",
+    "succeeded": true,
+    "stale": false
   }
 }

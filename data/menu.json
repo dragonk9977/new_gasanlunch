@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-22 11:22:51",
-  "updated_at_display": "2026.12.22 11:22",
+  "updated_at": "2026-12-22 11:30:35",
+  "updated_at_display": "2026.12.22 11:30",
   "date": "2026-12-22",
   "date_display": "12월 22일",
   "weekday": "화",
   "weather": {
-    "temp": 3.9,
+    "temp": 4.4,
     "precipitation": 0.0,
     "condition": "구름 조금",
     "emoji": "⛅"
@@ -139,19 +139,89 @@
           "lng": 126.88397958
         }
       ],
-      "source": "kakao_posts",
-      "html": "\n                    <img\n                        src=\"https://k.kakaocdn.net/dn/IesKm/dJMcadq7lun/TfMTannmJf0CssGdV8PQrk/img_xl.jpg\"\n                        class=\"menu-image\"\n                        alt=\"온정찬 오늘의 메뉴\"\n                    >\n                    ",
+      "source": "gemini_ocr",
+      "html": "\n    <div class=\"text-menu\">\n        <div class=\"menu-line cat-main\">🔥 🥩 부추제육볶음</div>\n<div class=\"menu-line cat-main\">카레라이스</div>\n<div class=\"menu-line cat-main\">새우감자고로케&amp;스윗칠리</div>\n<div class=\"menu-line cat-soup\">🥩 🍲 소고기해장국</div>\n<div class=\"menu-line cat-side\">도토리묵김치무침</div>\n<div class=\"menu-line cat-side\">무생채</div>\n<div class=\"menu-line cat-side\">🥗 가든샐러드&amp;두가지드레싱</div>\n<div class=\"menu-line cat-soup\">🍜 셀프한강라면</div>\n<div class=\"menu-line cat-kimchi\">간장깻잎절임</div>\n<div class=\"menu-line cat-kimchi\">🍲 국내산포기김치</div>\n<div class=\"menu-line cat-snack\">흑임자연유찐빵</div>\n<div class=\"menu-line cat-drink\">매실차, 옥수수차, 숭늉</div>\n    </div>\n    ",
       "raw_ref": {
         "type": "image",
         "url": "https://k.kakaocdn.net/dn/IesKm/dJMcadq7lun/TfMTannmJf0CssGdV8PQrk/img_xl.jpg"
       },
-      "badges": [],
-      "items": [],
+      "badges": [
+        {
+          "label": "인기",
+          "emoji": "🔥"
+        },
+        {
+          "label": "고기",
+          "emoji": "🥩"
+        },
+        {
+          "label": "면",
+          "emoji": "🍜"
+        },
+        {
+          "label": "국물",
+          "emoji": "🍲"
+        },
+        {
+          "label": "건강식",
+          "emoji": "🥗"
+        }
+      ],
+      "items": [
+        {
+          "name": "부추제육볶음",
+          "category": "main"
+        },
+        {
+          "name": "카레라이스",
+          "category": "main"
+        },
+        {
+          "name": "새우감자고로케&스윗칠리",
+          "category": "main"
+        },
+        {
+          "name": "소고기해장국",
+          "category": "soup"
+        },
+        {
+          "name": "도토리묵김치무침",
+          "category": "side"
+        },
+        {
+          "name": "무생채",
+          "category": "side"
+        },
+        {
+          "name": "가든샐러드&두가지드레싱",
+          "category": "side"
+        },
+        {
+          "name": "셀프한강라면",
+          "category": "soup"
+        },
+        {
+          "name": "간장깻잎절임",
+          "category": "kimchi"
+        },
+        {
+          "name": "국내산포기김치",
+          "category": "kimchi"
+        },
+        {
+          "name": "흑임자연유찐빵",
+          "category": "snack"
+        },
+        {
+          "name": "매실차, 옥수수차, 숭늉",
+          "category": "drink"
+        }
+      ],
       "price": 7500,
       "source_hash": null,
       "menu_status": "today",
       "menu_date": "2026-12-22",
-      "checked_at": "11:22",
+      "checked_at": "11:30",
       "pipeline_version": 4
     },
     {
@@ -203,19 +273,105 @@
           "lng": 126.8860495
         }
       ],
-      "source": "kakao_profile",
-      "html": "\n                    <img\n                        src=\"https://k.kakaocdn.net/dn/duHHGi/dJMcaficFKq/2Z4V6aqYnk9VG56wiy4KW1/img.png\"\n                        class=\"menu-image\"\n                        alt=\"런치투게더 오늘의 메뉴\"\n                    >\n                    ",
+      "source": "gemini_ocr",
+      "html": "\n    <div class=\"text-menu\">\n        <div class=\"menu-line cat-main\">수제꿔바로우</div>\n<div class=\"menu-line cat-main\">🥩 안동찜닭</div>\n<div class=\"menu-line cat-main\">🍜 해물짬뽕볶음면</div>\n<div class=\"menu-line cat-soup\">🍲 부대찌개</div>\n<div class=\"menu-line cat-side\">느타리버섯볶음</div>\n<div class=\"menu-line cat-side\">🥗 브로컬리두부무침</div>\n<div class=\"menu-line cat-side\">🥗 그린샐러드 &amp; 드레싱</div>\n<div class=\"menu-line cat-kimchi\">포기김치</div>\n<div class=\"menu-line cat-snack\">조각사과</div>\n<div class=\"menu-line cat-snack\">식빵 토스트</div>\n<div class=\"menu-line cat-snack\">요거트 &amp; 시리얼</div>\n<div class=\"menu-line cat-snack\">🍜 라면땅 or 새우칩</div>\n<div class=\"menu-line cat-snack\">누룽지 숭늉</div>\n<div class=\"menu-line cat-soup\">🍜 셀프라면</div>\n<div class=\"menu-line cat-drink\">아메리카노</div>\n<div class=\"menu-line cat-drink\">🍚 잡곡밥 &amp; 백미밥</div>\n    </div>\n    ",
       "raw_ref": {
         "type": "image",
         "url": "https://k.kakaocdn.net/dn/duHHGi/dJMcaficFKq/2Z4V6aqYnk9VG56wiy4KW1/img.png"
       },
-      "badges": [],
-      "items": [],
+      "badges": [
+        {
+          "label": "고기",
+          "emoji": "🥩"
+        },
+        {
+          "label": "면",
+          "emoji": "🍜"
+        },
+        {
+          "label": "밥",
+          "emoji": "🍚"
+        },
+        {
+          "label": "국물",
+          "emoji": "🍲"
+        },
+        {
+          "label": "건강식",
+          "emoji": "🥗"
+        }
+      ],
+      "items": [
+        {
+          "name": "수제꿔바로우",
+          "category": "main"
+        },
+        {
+          "name": "안동찜닭",
+          "category": "main"
+        },
+        {
+          "name": "해물짬뽕볶음면",
+          "category": "main"
+        },
+        {
+          "name": "부대찌개",
+          "category": "soup"
+        },
+        {
+          "name": "느타리버섯볶음",
+          "category": "side"
+        },
+        {
+          "name": "브로컬리두부무침",
+          "category": "side"
+        },
+        {
+          "name": "그린샐러드 & 드레싱",
+          "category": "side"
+        },
+        {
+          "name": "포기김치",
+          "category": "kimchi"
+        },
+        {
+          "name": "조각사과",
+          "category": "snack"
+        },
+        {
+          "name": "식빵 토스트",
+          "category": "snack"
+        },
+        {
+          "name": "요거트 & 시리얼",
+          "category": "snack"
+        },
+        {
+          "name": "라면땅 or 새우칩",
+          "category": "snack"
+        },
+        {
+          "name": "누룽지 숭늉",
+          "category": "snack"
+        },
+        {
+          "name": "셀프라면",
+          "category": "soup"
+        },
+        {
+          "name": "아메리카노",
+          "category": "drink"
+        },
+        {
+          "name": "잡곡밥 & 백미밥",
+          "category": "drink"
+        }
+      ],
       "price": 8000,
       "source_hash": null,
       "menu_status": "today",
       "menu_date": "2026-12-22",
-      "checked_at": "11:22",
+      "checked_at": "11:30",
       "pipeline_version": 4
     },
     {
@@ -313,7 +469,7 @@
       "source_hash": null,
       "menu_status": "today",
       "menu_date": "2026-12-22",
-      "checked_at": "11:22",
+      "checked_at": "11:30",
       "pipeline_version": 4
     },
     {
