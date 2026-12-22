@@ -880,6 +880,10 @@ def download_image_bytes(url):
 # AI가 '오늘 날짜가 아닌 이미지'라고 판단한 식당 (오래된 포스터/게시물 감지용)
 stale_image_restaurants = set()
 
+# Gemini API 자체가 에러(할당량 초과/서버 오류/타임아웃)를 낸 식당.
+# 이런 실패는 '이미지 문제'가 아니라 일시적이므로 '오늘 실패' 기록을 남기지 않고 다음 실행에서 다시 시도한다.
+gemini_api_error_restaurants = set()
+
 
 def build_image_extraction_prompt(restaurant_name):
     if restaurant_name == "오정":
@@ -1035,6 +1039,7 @@ def extract_menu_via_gemini(image_bytes, mime_type, restaurant_name):
 
             if "candidates" not in data:
                 print(f"     → [{restaurant_name}] Gemini({model_name}) 응답 이상 (HTTP {res.status_code}): {data}")
+                gemini_api_error_restaurants.add(restaurant_name)
                 continue
 
             text = data["candidates"][0]["content"]["parts"][0]["text"]
@@ -1046,6 +1051,7 @@ def extract_menu_via_gemini(image_bytes, mime_type, restaurant_name):
 
         except Exception as e:
             print(f"     → [{restaurant_name}] Gemini({model_name}) 추출 실패: {e}")
+            gemini_api_error_restaurants.add(restaurant_name)
 
     return None
 
@@ -1167,8 +1173,12 @@ def extract_menu_via_ai(image_bytes, mime_type, restaurant_name):
     h = content_hash(image_bytes)
 
     if should_call_gemini(restaurant_name, h):
+        gemini_api_error_restaurants.discard(restaurant_name)
         items = extract_menu_via_gemini(image_bytes, mime_type, restaurant_name)
-        record_gemini_attempt(restaurant_name, h, bool(items))
+        if items or restaurant_name not in gemini_api_error_restaurants:
+            record_gemini_attempt(restaurant_name, h, bool(items))
+        else:
+            print(f"     → [{restaurant_name}] Gemini API 오류(할당량/서버) → 실패 기록 안 남기고 다음 실행에서 재시도")
         if items:
             return items, "gemini_ocr"
 
