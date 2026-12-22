@@ -24,8 +24,8 @@
   },
   "오정": {
     "date": "2026-12-22",
-    "hash": "75c422337240afcb",
-    "succeeded": false,
-    "stale": true
+    "hash": "789db2c2ca384d35",
+    "succeeded": true,
+    "stale": false
   }
 }
