@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24 09:30:50",
-  "updated_at_display": "2026.12.24 09:30",
+  "updated_at": "2026-12-24 09:40:30",
+  "updated_at_display": "2026.12.24 09:40",
   "date": "2026-12-24",
   "date_display": "12월 24일",
   "weekday": "목",
@@ -532,19 +532,93 @@
           "lng": 126.88241839
         }
       ],
-      "source": "kakao_first",
-      "html": "\n                    <img\n                        src=\"https://k.kakaocdn.net/dn/lGHyg/dJMcai6XyUJ/U1iH4IWcXL2kYmRd8cCzPK/img_xl.jpg\"\n                        class=\"menu-image\"\n                        alt=\"밥심 오늘의 메뉴\"\n                    >\n                    ",
+      "source": "gemini_ocr",
+      "html": "\n    <div class=\"text-menu\">\n        <div class=\"menu-line cat-main\">🥩 🍲 오리지널닭도리탕</div>\n<div class=\"menu-line cat-main\">🔥 🥗 두부돈까스</div>\n<div class=\"menu-line cat-soup\">🍲 김치찌개</div>\n<div class=\"menu-line cat-side\">꽃게무침</div>\n<div class=\"menu-line cat-side\">삼색한식잡채</div>\n<div class=\"menu-line cat-side\">학교앞떡볶이</div>\n<div class=\"menu-line cat-side\">멸치마늘쫑볶음</div>\n<div class=\"menu-line cat-side\">물미역&amp;초장</div>\n<div class=\"menu-line cat-side\">🥗 야채샐러드(with과일소스)</div>\n<div class=\"menu-line cat-kimchi\">겉절이</div>\n<div class=\"menu-line cat-soup\">🍜 한강라면</div>\n<div class=\"menu-line cat-drink\">누룽지</div>\n<div class=\"menu-line cat-drink\">아이스커피</div>\n    </div>\n    ",
       "raw_ref": {
         "type": "image",
-        "url": "https://k.kakaocdn.net/dn/lGHyg/dJMcai6XyUJ/U1iH4IWcXL2kYmRd8cCzPK/img_xl.jpg"
+        "url": "https://k.kakaocdn.net/dn/k8soq/dJMcacMGE4w/L9DaWoCe9wCZR8n77RICq0/img_xl.jpg"
       },
-      "badges": [],
-      "items": [],
+      "badges": [
+        {
+          "label": "인기",
+          "emoji": "🔥"
+        },
+        {
+          "label": "고기",
+          "emoji": "🥩"
+        },
+        {
+          "label": "면",
+          "emoji": "🍜"
+        },
+        {
+          "label": "국물",
+          "emoji": "🍲"
+        },
+        {
+          "label": "건강식",
+          "emoji": "🥗"
+        }
+      ],
+      "items": [
+        {
+          "name": "오리지널닭도리탕",
+          "category": "main"
+        },
+        {
+          "name": "두부돈까스",
+          "category": "main"
+        },
+        {
+          "name": "김치찌개",
+          "category": "soup"
+        },
+        {
+          "name": "꽃게무침",
+          "category": "side"
+        },
+        {
+          "name": "삼색한식잡채",
+          "category": "side"
+        },
+        {
+          "name": "학교앞떡볶이",
+          "category": "side"
+        },
+        {
+          "name": "멸치마늘쫑볶음",
+          "category": "side"
+        },
+        {
+          "name": "물미역&초장",
+          "category": "side"
+        },
+        {
+          "name": "야채샐러드(with과일소스)",
+          "category": "side"
+        },
+        {
+          "name": "겉절이",
+          "category": "kimchi"
+        },
+        {
+          "name": "한강라면",
+          "category": "soup"
+        },
+        {
+          "name": "누룽지",
+          "category": "drink"
+        },
+        {
+          "name": "아이스커피",
+          "category": "drink"
+        }
+      ],
       "price": 7500,
       "source_hash": null,
-      "menu_status": "preserved_from_previous_run",
+      "menu_status": "today",
       "menu_date": "2026-12-24",
-      "checked_at": "09:10",
+      "checked_at": "09:40",
       "pipeline_version": 4
     }
   ]
