@@ -1,17 +1,302 @@
 {
-  "updated_at": "2026-12-25 11:40:33",
-  "updated_at_display": "2026.12.25 11:40",
-  "date": "2026-12-25",
-  "date_display": "12월 25일",
-  "weekday": "금",
-  "is_closed_day": true,
-  "closed_reason": "크리스마스",
-  "closed_message": "🎉 오늘은 공휴일! 식당도 다 같이 쉬는 날이에요. 집밥 드세요~",
-  "weather": null,
+  "updated_at": "2026-12-28 00:00:37",
+  "updated_at_display": "2026.12.28 00:00",
+  "date": "2026-12-28",
+  "date_display": "12월 28일",
+  "weekday": "월",
+  "weather": {
+    "temp": -1.9,
+    "precipitation": 0.0,
+    "condition": "흐림",
+    "emoji": "☁️"
+  },
   "office": {
     "address": "서울 금천구 가산디지털2로 30",
     "lat": 37.471364252495015,
     "lng": 126.88404214632791
   },
-  "restaurants": []
+  "restaurants": [
+    {
+      "name": "오정",
+      "address": "서울 금천구 가산디지털2로 30",
+      "lat": 37.47120020547345,
+      "lng": 126.88352033871539,
+      "dist": 116,
+      "walk_min": 2,
+      "route": [
+        {
+          "lat": 37.47141734,
+          "lng": 126.88421309
+        },
+        {
+          "lat": 37.47130062,
+          "lng": 126.88426329
+        },
+        {
+          "lat": 37.47123528,
+          "lng": 126.88424926
+        },
+        {
+          "lat": 37.47105304,
+          "lng": 126.88358378
+        }
+      ],
+      "source": "stale_image",
+      "html": "\n                    <div class=\"error-menu\">\n                        📭 이번 주 오정 메뉴 포스터가 아직 안 올라왔어요.<br>\n                        (포스터 날짜가 오늘과 달라요)\n                    </div>\n                    ",
+      "raw_ref": null,
+      "badges": [],
+      "items": [],
+      "price": 7500,
+      "source_hash": "fd4bcbd6ff1dc76a",
+      "menu_status": "today",
+      "menu_date": "2026-12-28",
+      "checked_at": "00:00",
+      "pipeline_version": 4
+    },
+    {
+      "name": "온정찬",
+      "address": "서울 금천구 가산디지털1로 75-15",
+      "lat": 37.47218918507373,
+      "lng": 126.88410160863671,
+      "dist": 234,
+      "walk_min": 4,
+      "route": [
+        {
+          "lat": 37.47141734,
+          "lng": 126.88421309
+        },
+        {
+          "lat": 37.47197731,
+          "lng": 126.88394386
+        },
+        {
+          "lat": 37.47257659,
+          "lng": 126.88368111
+        },
+        {
+          "lat": 37.47257659,
+          "lng": 126.88368111
+        },
+        {
+          "lat": 37.47265805,
+          "lng": 126.88397958
+        }
+      ],
+      "source": "kakao_posts",
+      "html": "\n                    <img\n                        src=\"https://k.kakaocdn.net/dn/MgzGa/dJMcadDkpW6/54YUBWPaF7mGjbUEGYfss0/img_xl.jpg\"\n                        class=\"menu-image\"\n                        alt=\"온정찬 오늘의 메뉴\"\n                    >\n                    ",
+      "raw_ref": {
+        "type": "image",
+        "url": "https://k.kakaocdn.net/dn/MgzGa/dJMcadDkpW6/54YUBWPaF7mGjbUEGYfss0/img_xl.jpg"
+      },
+      "badges": [],
+      "items": [],
+      "price": 7500,
+      "source_hash": null,
+      "menu_status": "today",
+      "menu_date": "2026-12-28",
+      "checked_at": "00:00",
+      "pipeline_version": 4
+    },
+    {
+      "name": "런치투게더",
+      "address": "서울 금천구 가산디지털1로 58",
+      "lat": 37.471346435440815,
+      "lng": 126.88633772331427,
+      "dist": 342,
+      "walk_min": 6,
+      "route": [
+        {
+          "lat": 37.47140824,
+          "lng": 126.88421754
+        },
+        {
+          "lat": 37.47172571,
+          "lng": 126.88530234
+        },
+        {
+          "lat": 37.47172571,
+          "lng": 126.88530234
+        },
+        {
+          "lat": 37.47179012,
+          "lng": 126.88552416
+        },
+        {
+          "lat": 37.47179012,
+          "lng": 126.88552416
+        },
+        {
+          "lat": 37.47085344,
+          "lng": 126.88594936
+        },
+        {
+          "lat": 37.47085344,
+          "lng": 126.88594936
+        },
+        {
+          "lat": 37.47092577,
+          "lng": 126.88621146
+        },
+        {
+          "lat": 37.47092577,
+          "lng": 126.88621146
+        },
+        {
+          "lat": 37.47125687,
+          "lng": 126.8860495
+        }
+      ],
+      "source": "kakao_profile",
+      "html": "\n                    <img\n                        src=\"https://k.kakaocdn.net/dn/B9Xbe/dJMcafCvPh5/9mRKb69lzlKccb0CtBObcK/img.png\"\n                        class=\"menu-image\"\n                        alt=\"런치투게더 오늘의 메뉴\"\n                    >\n                    ",
+      "raw_ref": {
+        "type": "image",
+        "url": "https://k.kakaocdn.net/dn/B9Xbe/dJMcafCvPh5/9mRKb69lzlKccb0CtBObcK/img.png"
+      },
+      "badges": [],
+      "items": [],
+      "price": 8000,
+      "source_hash": null,
+      "menu_status": "today",
+      "menu_date": "2026-12-28",
+      "checked_at": "00:00",
+      "pipeline_version": 4
+    },
+    {
+      "name": "런치타임",
+      "address": "서울 금천구 가산디지털2로 24",
+      "lat": 37.47089827252637,
+      "lng": 126.88388201555182,
+      "dist": 104,
+      "walk_min": 2,
+      "route": [
+        {
+          "lat": 37.47141734,
+          "lng": 126.88421309
+        },
+        {
+          "lat": 37.47130062,
+          "lng": 126.88426329
+        },
+        {
+          "lat": 37.47123528,
+          "lng": 126.88424926
+        },
+        {
+          "lat": 37.47110975,
+          "lng": 126.88379085
+        }
+      ],
+      "source": "none",
+      "html": "\n                    <div class=\"error-menu\">\n                        오늘의 런치타임 메뉴를 찾지 못했습니다.\n                    </div>\n                    ",
+      "raw_ref": null,
+      "badges": [],
+      "items": [],
+      "price": 7500,
+      "source_hash": null,
+      "menu_status": "missing",
+      "menu_date": null,
+      "checked_at": null,
+      "pipeline_version": 4
+    },
+    {
+      "name": "밥심",
+      "address": "서울 금천구 가산디지털2로 46",
+      "lat": 37.472650897653246,
+      "lng": 126.8826763789836,
+      "dist": 325,
+      "walk_min": 5,
+      "route": [
+        {
+          "lat": 37.47141734,
+          "lng": 126.88421309
+        },
+        {
+          "lat": 37.47165478,
+          "lng": 126.88409702
+        },
+        {
+          "lat": 37.47165478,
+          "lng": 126.88409702
+        },
+        {
+          "lat": 37.47141378,
+          "lng": 126.88320316
+        },
+        {
+          "lat": 37.47142388,
+          "lng": 126.88317276
+        },
+        {
+          "lat": 37.47145146,
+          "lng": 126.88315929
+        },
+        {
+          "lat": 37.47145481,
+          "lng": 126.88312678
+        },
+        {
+          "lat": 37.47140399,
+          "lng": 126.8829444
+        },
+        {
+          "lat": 37.47140399,
+          "lng": 126.8829444
+        },
+        {
+          "lat": 37.47160237,
+          "lng": 126.88286166
+        },
+        {
+          "lat": 37.47219358,
+          "lng": 126.8826016
+        },
+        {
+          "lat": 37.47225733,
+          "lng": 126.8825791
+        },
+        {
+          "lat": 37.47229512,
+          "lng": 126.882637
+        },
+        {
+          "lat": 37.47229512,
+          "lng": 126.882637
+        },
+        {
+          "lat": 37.47238517,
+          "lng": 126.88259021
+        },
+        {
+          "lat": 37.47238517,
+          "lng": 126.88259021
+        },
+        {
+          "lat": 37.47238286,
+          "lng": 126.88252802
+        },
+        {
+          "lat": 37.47245058,
+          "lng": 126.88247493
+        },
+        {
+          "lat": 37.47257841,
+          "lng": 126.88241839
+        }
+      ],
+      "source": "kakao_first",
+      "html": "\n                    <img\n                        src=\"https://k.kakaocdn.net/dn/k8soq/dJMcacMGE4w/L9DaWoCe9wCZR8n77RICq0/img_xl.jpg\"\n                        class=\"menu-image\"\n                        alt=\"밥심 오늘의 메뉴\"\n                    >\n                    ",
+      "raw_ref": {
+        "type": "image",
+        "url": "https://k.kakaocdn.net/dn/k8soq/dJMcacMGE4w/L9DaWoCe9wCZR8n77RICq0/img_xl.jpg"
+      },
+      "badges": [],
+      "items": [],
+      "price": 7500,
+      "source_hash": null,
+      "menu_status": "today",
+      "menu_date": "2026-12-28",
+      "checked_at": "00:00",
+      "pipeline_version": 4
+    }
+  ]
 }
