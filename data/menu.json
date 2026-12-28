@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28 11:00:42",
-  "updated_at_display": "2026.12.28 11:00",
+  "updated_at": "2026-12-28 11:10:32",
+  "updated_at_display": "2026.12.28 11:10",
   "date": "2026-12-28",
   "date_display": "12월 28일",
   "weekday": "월",
@@ -50,7 +50,7 @@
       "source_hash": "fd4bcbd6ff1dc76a",
       "menu_status": "today",
       "menu_date": "2026-12-28",
-      "checked_at": "11:00",
+      "checked_at": "11:10",
       "pipeline_version": 4
     },
     {
@@ -416,7 +416,7 @@
       "source_hash": null,
       "menu_status": "today",
       "menu_date": "2026-12-28",
-      "checked_at": "11:00",
+      "checked_at": "11:10",
       "pipeline_version": 4
     },
     {
