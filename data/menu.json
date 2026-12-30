@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31 00:00:57",
-  "updated_at_display": "2026.12.31 00:00",
+  "updated_at": "2026-12-31 00:20:32",
+  "updated_at_display": "2026.12.31 00:20",
   "date": "2026-12-31",
   "date_display": "12월 31일",
   "weekday": "목",
@@ -159,16 +159,19 @@
           "lng": 126.88397958
         }
       ],
-      "source": "",
-      "html": "\n                <div class=\"error-menu\">\n                    온정찬 메뉴 이미지를 찾지 못했습니다.\n                </div>\n                ",
-      "raw_ref": null,
+      "source": "kakao_posts",
+      "html": "\n                    <img\n                        src=\"https://k.kakaocdn.net/dn/bALqyZ/dJMcacTaFI9/1BfOksSFMRMTg3dcdAvm1k/img_xl.jpg\"\n                        class=\"menu-image\"\n                        alt=\"온정찬 오늘의 메뉴\"\n                    >\n                    ",
+      "raw_ref": {
+        "type": "image",
+        "url": "https://k.kakaocdn.net/dn/bALqyZ/dJMcacTaFI9/1BfOksSFMRMTg3dcdAvm1k/img_xl.jpg"
+      },
       "badges": [],
       "items": [],
       "price": 7500,
       "source_hash": null,
-      "menu_status": "missing",
-      "menu_date": null,
-      "checked_at": null,
+      "menu_status": "today",
+      "menu_date": "2026-12-31",
+      "checked_at": "00:20",
       "pipeline_version": 4
     },
     {
@@ -220,16 +223,19 @@
           "lng": 126.8860495
         }
       ],
-      "source": "",
-      "html": "\n                <div class=\"error-menu\">\n                    카카오 메뉴 이미지를 찾지 못했습니다.\n                </div>\n                ",
-      "raw_ref": null,
+      "source": "kakao_profile",
+      "html": "\n                    <img\n                        src=\"https://k.kakaocdn.net/dn/bQgs2v/dJMcacsrUwh/jfch3jWrmOL7IOH8CXLZJ0/img_xl.jpg\"\n                        class=\"menu-image\"\n                        alt=\"런치투게더 오늘의 메뉴\"\n                    >\n                    ",
+      "raw_ref": {
+        "type": "image",
+        "url": "https://k.kakaocdn.net/dn/bQgs2v/dJMcacsrUwh/jfch3jWrmOL7IOH8CXLZJ0/img_xl.jpg"
+      },
       "badges": [],
       "items": [],
       "price": 8000,
       "source_hash": null,
-      "menu_status": "missing",
-      "menu_date": null,
-      "checked_at": null,
+      "menu_status": "today",
+      "menu_date": "2026-12-31",
+      "checked_at": "00:20",
       "pipeline_version": 4
     },
     {
@@ -354,16 +360,19 @@
           "lng": 126.88241839
         }
       ],
-      "source": "",
-      "html": "\n                <div class=\"error-menu\">\n                    카카오 메뉴 이미지를 찾지 못했습니다.\n                </div>\n                ",
-      "raw_ref": null,
+      "source": "kakao_first",
+      "html": "\n                    <img\n                        src=\"https://k.kakaocdn.net/dn/chSXi6/dJMcabmH37H/CT00PkWnMCDctKayIuWqs0/img_xl.jpg\"\n                        class=\"menu-image\"\n                        alt=\"밥심 오늘의 메뉴\"\n                    >\n                    ",
+      "raw_ref": {
+        "type": "image",
+        "url": "https://k.kakaocdn.net/dn/chSXi6/dJMcabmH37H/CT00PkWnMCDctKayIuWqs0/img_xl.jpg"
+      },
       "badges": [],
       "items": [],
       "price": 7500,
       "source_hash": null,
-      "menu_status": "missing",
-      "menu_date": null,
-      "checked_at": null,
+      "menu_status": "today",
+      "menu_date": "2026-12-31",
+      "checked_at": "00:20",
       "pipeline_version": 4
     }
   ]
