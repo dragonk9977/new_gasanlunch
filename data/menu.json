@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30 10:10:30",
-  "updated_at_display": "2026.12.30 10:10",
+  "updated_at": "2026-12-30 10:20:32",
+  "updated_at_display": "2026.12.30 10:20",
   "date": "2026-12-30",
   "date_display": "12월 30일",
   "weekday": "수",
@@ -155,19 +155,81 @@
           "lng": 126.88397958
         }
       ],
-      "source": "kakao_posts",
-      "html": "\n                    <img\n                        src=\"https://k.kakaocdn.net/dn/bmMaUC/dJMcafvMrZG/HS72oJnpQrvYgAhdyLxLL0/img_xl.jpg\"\n                        class=\"menu-image\"\n                        alt=\"온정찬 오늘의 메뉴\"\n                    >\n                    ",
+      "source": "gemini_ocr",
+      "html": "\n    <div class=\"text-menu\">\n        <div class=\"menu-line cat-main\">돈사태버섯찜</div>\n<div class=\"menu-line cat-main\">통살새우까스&amp;타르타르</div>\n<div class=\"menu-line cat-soup\">🍲 사골떡국</div>\n<div class=\"menu-line cat-soup\">🍜 셀프한강라면</div>\n<div class=\"menu-line cat-side\">청양메추리알볼어묵조림</div>\n<div class=\"menu-line cat-side\">꽃맛살콘사라다</div>\n<div class=\"menu-line cat-side\">🥗 콩나물무침</div>\n<div class=\"menu-line cat-side\">🥗 가든샐러드&amp;두가지드레싱</div>\n<div class=\"menu-line cat-kimchi\">🍲 국내산포기김치</div>\n<div class=\"menu-line cat-kimchi\">무생채</div>\n<div class=\"menu-line cat-snack\">한그릇코너-깨찰빵*단팥소스</div>\n<div class=\"menu-line cat-drink\">매실차, 옥수수차, 숭늉</div>\n    </div>\n    ",
       "raw_ref": {
         "type": "image",
-        "url": "https://k.kakaocdn.net/dn/bmMaUC/dJMcafvMrZG/HS72oJnpQrvYgAhdyLxLL0/img_xl.jpg"
+        "url": "https://k.kakaocdn.net/dn/bALqyZ/dJMcacTaFI9/1BfOksSFMRMTg3dcdAvm1k/img_xl.jpg"
       },
-      "badges": [],
-      "items": [],
+      "badges": [
+        {
+          "label": "면",
+          "emoji": "🍜"
+        },
+        {
+          "label": "국물",
+          "emoji": "🍲"
+        },
+        {
+          "label": "건강식",
+          "emoji": "🥗"
+        }
+      ],
+      "items": [
+        {
+          "name": "돈사태버섯찜",
+          "category": "main"
+        },
+        {
+          "name": "통살새우까스&타르타르",
+          "category": "main"
+        },
+        {
+          "name": "사골떡국",
+          "category": "soup"
+        },
+        {
+          "name": "셀프한강라면",
+          "category": "soup"
+        },
+        {
+          "name": "청양메추리알볼어묵조림",
+          "category": "side"
+        },
+        {
+          "name": "꽃맛살콘사라다",
+          "category": "side"
+        },
+        {
+          "name": "콩나물무침",
+          "category": "side"
+        },
+        {
+          "name": "가든샐러드&두가지드레싱",
+          "category": "side"
+        },
+        {
+          "name": "국내산포기김치",
+          "category": "kimchi"
+        },
+        {
+          "name": "무생채",
+          "category": "kimchi"
+        },
+        {
+          "name": "한그릇코너-깨찰빵*단팥소스",
+          "category": "snack"
+        },
+        {
+          "name": "매실차, 옥수수차, 숭늉",
+          "category": "drink"
+        }
+      ],
       "price": 7500,
       "source_hash": null,
-      "menu_status": "preserved_from_previous_run",
+      "menu_status": "today",
       "menu_date": "2026-12-30",
-      "checked_at": "09:40",
+      "checked_at": "10:20",
       "pipeline_version": 4
     },
     {
