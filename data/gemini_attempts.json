@@ -5,8 +5,8 @@
     "succeeded": false
   },
   "밥심": {
-    "date": "2026-12-30",
-    "hash": "86019239f9ed0c00",
+    "date": "2026-12-31",
+    "hash": "6ab59f6dad0c0244",
     "succeeded": true,
     "stale": false
   },
@@ -23,8 +23,8 @@
     "stale": false
   },
   "런치투게더": {
-    "date": "2026-12-30",
-    "hash": "510be80e0cd2cfbe",
+    "date": "2026-12-31",
+    "hash": "9e794352fdf5995b",
     "succeeded": true,
     "stale": false
   }
